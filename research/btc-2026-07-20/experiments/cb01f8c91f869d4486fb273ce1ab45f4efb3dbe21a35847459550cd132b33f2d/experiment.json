@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "cb01f8c91f869d4486fb273ce1ab45f4efb3dbe21a35847459550cd132b33f2d",
+  "created_at": "2026-07-20T11:23:39.073701+00:00",
+  "config": {
+    "system_version": "0.3.0",
+    "asset": "BTC/USDT",
+    "hypothesis": "90日正动量可能在长期样本中提供趋势过滤",
+    "invalidation": "样本外总收益不优于同期买入持有且未显著降低最大回撤",
+    "strategy": "momentum",
+    "train_ratio": 0.7,
+    "fast": 7,
+    "slow": 30,
+    "lookback": 90,
+    "fee_bps": 10.0,
+    "slippage_bps": 5.0,
+    "periods_per_year": 365,
+    "periods_per_year_source": "inferred-from-median-interval",
+    "min_partition_rows": 30,
+    "data_sha256": "558ef151b154be923a2f5e2f3f90b51e44b62323839fef2e4d5bd8866a16e185",
+    "code_sha256": {
+      "research_core.py": "d0b41ea2f544edfd55ddfeeaf7b356a518ec4370f9bd55094006581c36392152",
+      "run_experiment.py": "daa494ff78c20c3642802f3dfbb00f4571f769e6aeebda5f666f5e021db86c54"
+    }
+  },
+  "split": {
+    "method": "chronological independent partitions",
+    "index": 1278,
+    "train_rows": 1278,
+    "test_rows": 548,
+    "train_end": "2025-01-17T00:00:00+00:00",
+    "test_start": "2025-01-18T00:00:00+00:00",
+    "warning": "The test partition initializes strategy state independently; its warm-up occurs inside the test period."
+  },
+  "artifacts": {
+    "data_snapshot": {
+      "file": "data_snapshot.csv",
+      "sha256": "558ef151b154be923a2f5e2f3f90b51e44b62323839fef2e4d5bd8866a16e185"
+    },
+    "train_result": {
+      "file": "train_result.json",
+      "sha256": "0411dc9fc1faa518af6ff01a56f2f3b0045df7c713027d6a03430e3c732636d2"
+    },
+    "test_result": {
+      "file": "test_result.json",
+      "sha256": "37cabf6f6d67c2b96757bd5722ba106582c080f4ddab99b52935e3972e6400c3"
+    }
+  },
+  "summary": {
+    "train_total_return": 0.6173350443156305,
+    "train_benchmark_return": 2.4884237271465337,
+    "test_total_return": -0.03660368311580264,
+    "test_benchmark_return": -0.3819071690897793,
+    "test_excess_return": 0.34530348597397664,
+    "test_max_drawdown": -0.250515185392011
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "加密资产研究助手"
+  short_description: "可复现的加密资产研究、回测、风险分析与版本化报告工作流"
+  default_prompt: "使用 $crypto-research-assistant 校验行情数据并生成一份带风险指标的研究报告。"

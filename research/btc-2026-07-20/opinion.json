@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "asset": "BTC/USDT",
+  "source_file": "research/btc-2026-07-20/binance-daily/market.csv",
+  "data": {
+    "start": "2021-07-20T00:00:00+00:00",
+    "end": "2026-07-19T00:00:00+00:00",
+    "rows": 1826,
+    "latest_close": 64722.54,
+    "periods_per_year": 365
+  },
+  "windows": {
+    "short": 50,
+    "long": 200,
+    "return": 90
+  },
+  "metrics": {
+    "short_ma": 63416.492999999995,
+    "long_ma": 73088.72559999999,
+    "short_return": -0.14660189604642448,
+    "long_return": -0.26156469578047337,
+    "current_drawdown": -0.48080139555621293,
+    "max_drawdown": -0.7662925431645935,
+    "annualized_volatility": 0.5269623706560856
+  },
+  "opinion": {
+    "rating": "继续观察（信号混合）",
+    "confidence": "低",
+    "score": -2,
+    "supporting_evidence": [
+      "最新收盘价高于 50 周期均线"
+    ],
+    "contrary_evidence": [
+      "50 周期均线低于 200 周期均线",
+      "近 90 个观测周期收益为负",
+      "近 200 个观测周期收益为负"
+    ],
+    "simulation_status": "暂不形成方向性模拟结论",
+    "scope": "价格与历史统计维度，不包含基本面、链上、订单簿或监管判断"
+  },
+  "invalidation_conditions": [
+    "未来 200 个观测周期内趋势条件持续失效",
+    "数据源出现缺失、异常或未经解释的价格跳变",
+    "加入基本面、链上或流动性证据后与价格信号冲突"
+  ]
+}

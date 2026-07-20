@@ -1,0 +1,7717 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-20T11:23:38.958090+00:00",
+  "data": {
+    "start": "2021-07-20T00:00:00+00:00",
+    "end": "2025-01-17T00:00:00+00:00",
+    "rows": 1278
+  },
+  "strategy": {
+    "name": "ma-cross",
+    "fast": 50,
+    "slow": 200,
+    "lookback": null,
+    "positioning": "long-or-cash; signal at close applies to next interval"
+  },
+  "assumptions": {
+    "fee_bps": 10.0,
+    "slippage_bps": 5.0,
+    "periods_per_year": 365,
+    "periods_per_year_source": "inferred-from-median-interval",
+    "initial_equity": 1.0,
+    "leverage": 1.0
+  },
+  "metrics": {
+    "ending_equity": 2.9011294499186926,
+    "total_return": 1.9011294499186926,
+    "annualized_return": 0.35585665726283633,
+    "annualized_volatility": 0.3421580577302662,
+    "sharpe_zero_rate": 1.0590623796635055,
+    "max_drawdown": -0.2607495770291405,
+    "trades": 5,
+    "turnover": 5.0
+  },
+  "equity_curve": [
+    {
+      "timestamp": "2021-07-20T00:00:00+00:00",
+      "close": 29790.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-21T00:00:00+00:00",
+      "close": 32144.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-22T00:00:00+00:00",
+      "close": 32287.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-23T00:00:00+00:00",
+      "close": 33634.09,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-24T00:00:00+00:00",
+      "close": 34258.14,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-25T00:00:00+00:00",
+      "close": 35381.02,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-26T00:00:00+00:00",
+      "close": 37237.6,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-27T00:00:00+00:00",
+      "close": 39457.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-28T00:00:00+00:00",
+      "close": 40019.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-29T00:00:00+00:00",
+      "close": 40016.48,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-30T00:00:00+00:00",
+      "close": 42206.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-07-31T00:00:00+00:00",
+      "close": 41461.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-01T00:00:00+00:00",
+      "close": 39845.44,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-02T00:00:00+00:00",
+      "close": 39147.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-03T00:00:00+00:00",
+      "close": 38207.05,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-04T00:00:00+00:00",
+      "close": 39723.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-05T00:00:00+00:00",
+      "close": 40862.46,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-06T00:00:00+00:00",
+      "close": 42836.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-07T00:00:00+00:00",
+      "close": 44572.54,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-08T00:00:00+00:00",
+      "close": 43794.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-09T00:00:00+00:00",
+      "close": 46253.4,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-10T00:00:00+00:00",
+      "close": 45584.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-11T00:00:00+00:00",
+      "close": 45511.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-12T00:00:00+00:00",
+      "close": 44399.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-13T00:00:00+00:00",
+      "close": 47800.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-14T00:00:00+00:00",
+      "close": 47068.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-15T00:00:00+00:00",
+      "close": 46973.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-16T00:00:00+00:00",
+      "close": 45901.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-17T00:00:00+00:00",
+      "close": 44695.95,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-18T00:00:00+00:00",
+      "close": 44705.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-19T00:00:00+00:00",
+      "close": 46760.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-20T00:00:00+00:00",
+      "close": 49322.47,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-21T00:00:00+00:00",
+      "close": 48821.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-22T00:00:00+00:00",
+      "close": 49239.22,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-23T00:00:00+00:00",
+      "close": 49488.85,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-24T00:00:00+00:00",
+      "close": 47674.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-25T00:00:00+00:00",
+      "close": 48973.32,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-26T00:00:00+00:00",
+      "close": 46843.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-27T00:00:00+00:00",
+      "close": 49069.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-28T00:00:00+00:00",
+      "close": 48895.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-29T00:00:00+00:00",
+      "close": 48767.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-30T00:00:00+00:00",
+      "close": 46982.91,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-08-31T00:00:00+00:00",
+      "close": 47100.89,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-01T00:00:00+00:00",
+      "close": 48810.52,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-02T00:00:00+00:00",
+      "close": 49246.64,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-03T00:00:00+00:00",
+      "close": 49999.14,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-04T00:00:00+00:00",
+      "close": 49915.64,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-05T00:00:00+00:00",
+      "close": 51756.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-06T00:00:00+00:00",
+      "close": 52663.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-07T00:00:00+00:00",
+      "close": 46863.73,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-08T00:00:00+00:00",
+      "close": 46048.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-09T00:00:00+00:00",
+      "close": 46395.14,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-10T00:00:00+00:00",
+      "close": 44850.91,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-11T00:00:00+00:00",
+      "close": 45173.69,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-12T00:00:00+00:00",
+      "close": 46025.24,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-13T00:00:00+00:00",
+      "close": 44940.73,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-14T00:00:00+00:00",
+      "close": 47111.52,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-15T00:00:00+00:00",
+      "close": 48121.41,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-16T00:00:00+00:00",
+      "close": 47737.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-17T00:00:00+00:00",
+      "close": 47299.98,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-18T00:00:00+00:00",
+      "close": 48292.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-19T00:00:00+00:00",
+      "close": 47241.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-20T00:00:00+00:00",
+      "close": 43015.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-21T00:00:00+00:00",
+      "close": 40734.38,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-22T00:00:00+00:00",
+      "close": 43543.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-23T00:00:00+00:00",
+      "close": 44865.26,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-24T00:00:00+00:00",
+      "close": 42810.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-25T00:00:00+00:00",
+      "close": 42670.64,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-26T00:00:00+00:00",
+      "close": 43160.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-27T00:00:00+00:00",
+      "close": 42147.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-28T00:00:00+00:00",
+      "close": 41026.54,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-29T00:00:00+00:00",
+      "close": 41524.28,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-09-30T00:00:00+00:00",
+      "close": 43824.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-01T00:00:00+00:00",
+      "close": 48141.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-02T00:00:00+00:00",
+      "close": 47634.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-03T00:00:00+00:00",
+      "close": 48200.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-04T00:00:00+00:00",
+      "close": 49224.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-05T00:00:00+00:00",
+      "close": 51471.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-06T00:00:00+00:00",
+      "close": 55315.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-07T00:00:00+00:00",
+      "close": 53785.22,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-08T00:00:00+00:00",
+      "close": 53951.43,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-09T00:00:00+00:00",
+      "close": 54949.72,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-10T00:00:00+00:00",
+      "close": 54659.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-11T00:00:00+00:00",
+      "close": 57471.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-12T00:00:00+00:00",
+      "close": 55996.93,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-13T00:00:00+00:00",
+      "close": 57367.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-14T00:00:00+00:00",
+      "close": 57347.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-15T00:00:00+00:00",
+      "close": 61672.42,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-16T00:00:00+00:00",
+      "close": 60875.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-17T00:00:00+00:00",
+      "close": 61528.33,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-18T00:00:00+00:00",
+      "close": 62009.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-19T00:00:00+00:00",
+      "close": 64280.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-20T00:00:00+00:00",
+      "close": 66001.41,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-21T00:00:00+00:00",
+      "close": 62193.15,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-22T00:00:00+00:00",
+      "close": 60688.22,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-23T00:00:00+00:00",
+      "close": 61286.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-24T00:00:00+00:00",
+      "close": 60852.22,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-25T00:00:00+00:00",
+      "close": 63078.78,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-26T00:00:00+00:00",
+      "close": 60328.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-27T00:00:00+00:00",
+      "close": 58413.44,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-28T00:00:00+00:00",
+      "close": 60575.89,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-29T00:00:00+00:00",
+      "close": 62253.71,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-30T00:00:00+00:00",
+      "close": 61859.19,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-10-31T00:00:00+00:00",
+      "close": 61299.8,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-01T00:00:00+00:00",
+      "close": 60911.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-02T00:00:00+00:00",
+      "close": 63219.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-03T00:00:00+00:00",
+      "close": 62896.48,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-04T00:00:00+00:00",
+      "close": 61395.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-05T00:00:00+00:00",
+      "close": 60937.12,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-06T00:00:00+00:00",
+      "close": 61470.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-07T00:00:00+00:00",
+      "close": 63273.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-08T00:00:00+00:00",
+      "close": 67525.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-09T00:00:00+00:00",
+      "close": 66947.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-10T00:00:00+00:00",
+      "close": 64882.43,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-11T00:00:00+00:00",
+      "close": 64774.26,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-12T00:00:00+00:00",
+      "close": 64122.23,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-13T00:00:00+00:00",
+      "close": 64380.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-14T00:00:00+00:00",
+      "close": 65519.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-15T00:00:00+00:00",
+      "close": 63606.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-16T00:00:00+00:00",
+      "close": 60058.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-17T00:00:00+00:00",
+      "close": 60344.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-18T00:00:00+00:00",
+      "close": 56891.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-19T00:00:00+00:00",
+      "close": 58052.24,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-20T00:00:00+00:00",
+      "close": 59707.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-21T00:00:00+00:00",
+      "close": 58622.02,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-22T00:00:00+00:00",
+      "close": 56247.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-23T00:00:00+00:00",
+      "close": 57541.27,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-24T00:00:00+00:00",
+      "close": 57138.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-25T00:00:00+00:00",
+      "close": 58960.36,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-26T00:00:00+00:00",
+      "close": 53726.53,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-27T00:00:00+00:00",
+      "close": 54721.03,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-28T00:00:00+00:00",
+      "close": 57274.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-29T00:00:00+00:00",
+      "close": 57776.25,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-11-30T00:00:00+00:00",
+      "close": 56950.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-01T00:00:00+00:00",
+      "close": 57184.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-02T00:00:00+00:00",
+      "close": 56480.34,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-03T00:00:00+00:00",
+      "close": 53601.05,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-04T00:00:00+00:00",
+      "close": 49152.47,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-05T00:00:00+00:00",
+      "close": 49396.33,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-06T00:00:00+00:00",
+      "close": 50441.92,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-07T00:00:00+00:00",
+      "close": 50588.95,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-08T00:00:00+00:00",
+      "close": 50471.19,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-09T00:00:00+00:00",
+      "close": 47545.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-10T00:00:00+00:00",
+      "close": 47140.54,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-11T00:00:00+00:00",
+      "close": 49389.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-12T00:00:00+00:00",
+      "close": 50053.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-13T00:00:00+00:00",
+      "close": 46702.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-14T00:00:00+00:00",
+      "close": 48343.28,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-15T00:00:00+00:00",
+      "close": 48864.98,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-16T00:00:00+00:00",
+      "close": 47632.38,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-17T00:00:00+00:00",
+      "close": 46131.2,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-18T00:00:00+00:00",
+      "close": 46834.48,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-19T00:00:00+00:00",
+      "close": 46681.23,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-20T00:00:00+00:00",
+      "close": 46914.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-21T00:00:00+00:00",
+      "close": 48889.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-22T00:00:00+00:00",
+      "close": 48588.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-23T00:00:00+00:00",
+      "close": 50838.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-24T00:00:00+00:00",
+      "close": 50820.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-25T00:00:00+00:00",
+      "close": 50399.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-26T00:00:00+00:00",
+      "close": 50775.49,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-27T00:00:00+00:00",
+      "close": 50701.44,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-28T00:00:00+00:00",
+      "close": 47543.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-29T00:00:00+00:00",
+      "close": 46464.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-30T00:00:00+00:00",
+      "close": 47120.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2021-12-31T00:00:00+00:00",
+      "close": 46216.93,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-01T00:00:00+00:00",
+      "close": 47722.65,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-02T00:00:00+00:00",
+      "close": 47286.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-03T00:00:00+00:00",
+      "close": 46446.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-04T00:00:00+00:00",
+      "close": 45832.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-05T00:00:00+00:00",
+      "close": 43451.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-06T00:00:00+00:00",
+      "close": 43082.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-07T00:00:00+00:00",
+      "close": 41566.48,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-08T00:00:00+00:00",
+      "close": 41679.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-09T00:00:00+00:00",
+      "close": 41864.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-10T00:00:00+00:00",
+      "close": 41822.49,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-11T00:00:00+00:00",
+      "close": 42729.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-12T00:00:00+00:00",
+      "close": 43902.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-13T00:00:00+00:00",
+      "close": 42560.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-14T00:00:00+00:00",
+      "close": 43059.96,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-15T00:00:00+00:00",
+      "close": 43084.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-16T00:00:00+00:00",
+      "close": 43071.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-17T00:00:00+00:00",
+      "close": 42201.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-18T00:00:00+00:00",
+      "close": 42352.12,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-19T00:00:00+00:00",
+      "close": 41660.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-20T00:00:00+00:00",
+      "close": 40680.91,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-21T00:00:00+00:00",
+      "close": 36445.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-22T00:00:00+00:00",
+      "close": 35071.42,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-23T00:00:00+00:00",
+      "close": 36244.55,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-24T00:00:00+00:00",
+      "close": 36660.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-25T00:00:00+00:00",
+      "close": 36958.32,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-26T00:00:00+00:00",
+      "close": 36809.34,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-27T00:00:00+00:00",
+      "close": 37160.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-28T00:00:00+00:00",
+      "close": 37716.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-29T00:00:00+00:00",
+      "close": 38166.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-30T00:00:00+00:00",
+      "close": 37881.76,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-01-31T00:00:00+00:00",
+      "close": 38466.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-01T00:00:00+00:00",
+      "close": 38694.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-02T00:00:00+00:00",
+      "close": 36896.36,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-03T00:00:00+00:00",
+      "close": 37311.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-04T00:00:00+00:00",
+      "close": 41574.25,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-05T00:00:00+00:00",
+      "close": 41382.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-06T00:00:00+00:00",
+      "close": 42380.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-07T00:00:00+00:00",
+      "close": 43839.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-08T00:00:00+00:00",
+      "close": 44042.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-09T00:00:00+00:00",
+      "close": 44372.72,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-10T00:00:00+00:00",
+      "close": 43495.44,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-11T00:00:00+00:00",
+      "close": 42373.73,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-12T00:00:00+00:00",
+      "close": 42217.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-13T00:00:00+00:00",
+      "close": 42053.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-14T00:00:00+00:00",
+      "close": 42535.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-15T00:00:00+00:00",
+      "close": 44544.86,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-16T00:00:00+00:00",
+      "close": 43873.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-17T00:00:00+00:00",
+      "close": 40515.7,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-18T00:00:00+00:00",
+      "close": 39974.44,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-19T00:00:00+00:00",
+      "close": 40079.17,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-20T00:00:00+00:00",
+      "close": 38386.89,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-21T00:00:00+00:00",
+      "close": 37008.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-22T00:00:00+00:00",
+      "close": 38230.33,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-23T00:00:00+00:00",
+      "close": 37250.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-24T00:00:00+00:00",
+      "close": 38327.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-25T00:00:00+00:00",
+      "close": 39219.17,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-26T00:00:00+00:00",
+      "close": 39116.72,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-27T00:00:00+00:00",
+      "close": 37699.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-02-28T00:00:00+00:00",
+      "close": 43160.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-01T00:00:00+00:00",
+      "close": 44421.2,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-02T00:00:00+00:00",
+      "close": 43892.98,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-03T00:00:00+00:00",
+      "close": 42454.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-04T00:00:00+00:00",
+      "close": 39148.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-05T00:00:00+00:00",
+      "close": 39397.96,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-06T00:00:00+00:00",
+      "close": 38420.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-07T00:00:00+00:00",
+      "close": 37988.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-08T00:00:00+00:00",
+      "close": 38730.63,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-09T00:00:00+00:00",
+      "close": 41941.71,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-10T00:00:00+00:00",
+      "close": 39422.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-11T00:00:00+00:00",
+      "close": 38729.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-12T00:00:00+00:00",
+      "close": 38807.36,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-13T00:00:00+00:00",
+      "close": 37777.34,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-14T00:00:00+00:00",
+      "close": 39671.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-15T00:00:00+00:00",
+      "close": 39280.33,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-16T00:00:00+00:00",
+      "close": 41114.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-17T00:00:00+00:00",
+      "close": 40917.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-18T00:00:00+00:00",
+      "close": 41757.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-19T00:00:00+00:00",
+      "close": 42201.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-20T00:00:00+00:00",
+      "close": 41262.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-21T00:00:00+00:00",
+      "close": 41002.25,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-22T00:00:00+00:00",
+      "close": 42364.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-23T00:00:00+00:00",
+      "close": 42882.76,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-24T00:00:00+00:00",
+      "close": 43991.46,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-25T00:00:00+00:00",
+      "close": 44313.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-26T00:00:00+00:00",
+      "close": 44511.27,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-27T00:00:00+00:00",
+      "close": 46827.76,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-28T00:00:00+00:00",
+      "close": 47122.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-29T00:00:00+00:00",
+      "close": 47434.8,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-30T00:00:00+00:00",
+      "close": 47067.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-03-31T00:00:00+00:00",
+      "close": 45510.34,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-01T00:00:00+00:00",
+      "close": 46283.49,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-02T00:00:00+00:00",
+      "close": 45811.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-03T00:00:00+00:00",
+      "close": 46407.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-04T00:00:00+00:00",
+      "close": 46580.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-05T00:00:00+00:00",
+      "close": 45497.55,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-06T00:00:00+00:00",
+      "close": 43170.47,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-07T00:00:00+00:00",
+      "close": 43444.19,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-08T00:00:00+00:00",
+      "close": 42252.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-09T00:00:00+00:00",
+      "close": 42753.97,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-10T00:00:00+00:00",
+      "close": 42158.85,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-11T00:00:00+00:00",
+      "close": 39530.45,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-12T00:00:00+00:00",
+      "close": 40074.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-13T00:00:00+00:00",
+      "close": 41147.79,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-14T00:00:00+00:00",
+      "close": 39942.38,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-15T00:00:00+00:00",
+      "close": 40551.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-16T00:00:00+00:00",
+      "close": 40378.71,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-17T00:00:00+00:00",
+      "close": 39678.12,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-18T00:00:00+00:00",
+      "close": 40801.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-19T00:00:00+00:00",
+      "close": 41493.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-20T00:00:00+00:00",
+      "close": 41358.19,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-21T00:00:00+00:00",
+      "close": 40480.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-22T00:00:00+00:00",
+      "close": 39709.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-23T00:00:00+00:00",
+      "close": 39441.6,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-24T00:00:00+00:00",
+      "close": 39450.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-25T00:00:00+00:00",
+      "close": 40426.08,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-26T00:00:00+00:00",
+      "close": 38112.65,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-27T00:00:00+00:00",
+      "close": 39235.72,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-28T00:00:00+00:00",
+      "close": 39742.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-29T00:00:00+00:00",
+      "close": 38596.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-04-30T00:00:00+00:00",
+      "close": 37630.8,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-01T00:00:00+00:00",
+      "close": 38468.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-02T00:00:00+00:00",
+      "close": 38525.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-03T00:00:00+00:00",
+      "close": 37728.95,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-04T00:00:00+00:00",
+      "close": 39690.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-05T00:00:00+00:00",
+      "close": 36552.97,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-06T00:00:00+00:00",
+      "close": 36013.77,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-07T00:00:00+00:00",
+      "close": 35472.39,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-08T00:00:00+00:00",
+      "close": 34038.4,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-09T00:00:00+00:00",
+      "close": 30076.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-10T00:00:00+00:00",
+      "close": 31017.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-11T00:00:00+00:00",
+      "close": 29103.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-12T00:00:00+00:00",
+      "close": 29029.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-13T00:00:00+00:00",
+      "close": 29287.05,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-14T00:00:00+00:00",
+      "close": 30086.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-15T00:00:00+00:00",
+      "close": 31328.89,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-16T00:00:00+00:00",
+      "close": 29874.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-17T00:00:00+00:00",
+      "close": 30444.93,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-18T00:00:00+00:00",
+      "close": 28715.32,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-19T00:00:00+00:00",
+      "close": 30319.23,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-20T00:00:00+00:00",
+      "close": 29201.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-21T00:00:00+00:00",
+      "close": 29445.06,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-22T00:00:00+00:00",
+      "close": 30293.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-23T00:00:00+00:00",
+      "close": 29109.15,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-24T00:00:00+00:00",
+      "close": 29654.58,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-25T00:00:00+00:00",
+      "close": 29542.15,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-26T00:00:00+00:00",
+      "close": 29201.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-27T00:00:00+00:00",
+      "close": 28629.8,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-28T00:00:00+00:00",
+      "close": 29031.33,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-29T00:00:00+00:00",
+      "close": 29468.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-30T00:00:00+00:00",
+      "close": 31734.22,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-05-31T00:00:00+00:00",
+      "close": 31801.04,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-01T00:00:00+00:00",
+      "close": 29805.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-02T00:00:00+00:00",
+      "close": 30452.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-03T00:00:00+00:00",
+      "close": 29700.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-04T00:00:00+00:00",
+      "close": 29864.04,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-05T00:00:00+00:00",
+      "close": 29919.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-06T00:00:00+00:00",
+      "close": 31373.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-07T00:00:00+00:00",
+      "close": 31125.33,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-08T00:00:00+00:00",
+      "close": 30204.77,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-09T00:00:00+00:00",
+      "close": 30109.93,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-10T00:00:00+00:00",
+      "close": 29091.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-11T00:00:00+00:00",
+      "close": 28424.7,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-12T00:00:00+00:00",
+      "close": 26574.53,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-13T00:00:00+00:00",
+      "close": 22487.41,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-14T00:00:00+00:00",
+      "close": 22136.41,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-15T00:00:00+00:00",
+      "close": 22583.72,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-16T00:00:00+00:00",
+      "close": 20401.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-17T00:00:00+00:00",
+      "close": 20468.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-18T00:00:00+00:00",
+      "close": 18970.79,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-19T00:00:00+00:00",
+      "close": 20574.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-20T00:00:00+00:00",
+      "close": 20573.89,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-21T00:00:00+00:00",
+      "close": 20723.52,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-22T00:00:00+00:00",
+      "close": 19987.99,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-23T00:00:00+00:00",
+      "close": 21110.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-24T00:00:00+00:00",
+      "close": 21237.69,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-25T00:00:00+00:00",
+      "close": 21491.19,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-26T00:00:00+00:00",
+      "close": 21038.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-27T00:00:00+00:00",
+      "close": 20742.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-28T00:00:00+00:00",
+      "close": 20281.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-29T00:00:00+00:00",
+      "close": 20123.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-06-30T00:00:00+00:00",
+      "close": 19942.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-01T00:00:00+00:00",
+      "close": 19279.8,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-02T00:00:00+00:00",
+      "close": 19252.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-03T00:00:00+00:00",
+      "close": 19315.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-04T00:00:00+00:00",
+      "close": 20236.71,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-05T00:00:00+00:00",
+      "close": 20175.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-06T00:00:00+00:00",
+      "close": 20564.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-07T00:00:00+00:00",
+      "close": 21624.98,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-08T00:00:00+00:00",
+      "close": 21594.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-09T00:00:00+00:00",
+      "close": 21591.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-10T00:00:00+00:00",
+      "close": 20862.47,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-11T00:00:00+00:00",
+      "close": 19963.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-12T00:00:00+00:00",
+      "close": 19328.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-13T00:00:00+00:00",
+      "close": 20234.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-14T00:00:00+00:00",
+      "close": 20588.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-15T00:00:00+00:00",
+      "close": 20830.04,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-16T00:00:00+00:00",
+      "close": 21195.6,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-17T00:00:00+00:00",
+      "close": 20798.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-18T00:00:00+00:00",
+      "close": 22432.58,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-19T00:00:00+00:00",
+      "close": 23396.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-20T00:00:00+00:00",
+      "close": 23223.3,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-21T00:00:00+00:00",
+      "close": 23152.19,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-22T00:00:00+00:00",
+      "close": 22684.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-23T00:00:00+00:00",
+      "close": 22451.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-24T00:00:00+00:00",
+      "close": 22579.68,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-25T00:00:00+00:00",
+      "close": 21310.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-26T00:00:00+00:00",
+      "close": 21254.67,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-27T00:00:00+00:00",
+      "close": 22952.45,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-28T00:00:00+00:00",
+      "close": 23842.93,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-29T00:00:00+00:00",
+      "close": 23773.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-30T00:00:00+00:00",
+      "close": 23643.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-07-31T00:00:00+00:00",
+      "close": 23293.32,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-01T00:00:00+00:00",
+      "close": 23268.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-02T00:00:00+00:00",
+      "close": 22987.79,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-03T00:00:00+00:00",
+      "close": 22818.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-04T00:00:00+00:00",
+      "close": 22622.98,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-05T00:00:00+00:00",
+      "close": 23312.42,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-06T00:00:00+00:00",
+      "close": 22954.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-07T00:00:00+00:00",
+      "close": 23174.39,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-08T00:00:00+00:00",
+      "close": 23810.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-09T00:00:00+00:00",
+      "close": 23149.95,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-10T00:00:00+00:00",
+      "close": 23954.05,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-11T00:00:00+00:00",
+      "close": 23934.39,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-12T00:00:00+00:00",
+      "close": 24403.68,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-13T00:00:00+00:00",
+      "close": 24441.38,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-14T00:00:00+00:00",
+      "close": 24305.24,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-15T00:00:00+00:00",
+      "close": 24094.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-16T00:00:00+00:00",
+      "close": 23854.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-17T00:00:00+00:00",
+      "close": 23342.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-18T00:00:00+00:00",
+      "close": 23191.2,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-19T00:00:00+00:00",
+      "close": 20834.39,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-20T00:00:00+00:00",
+      "close": 21140.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-21T00:00:00+00:00",
+      "close": 21515.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-22T00:00:00+00:00",
+      "close": 21399.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-23T00:00:00+00:00",
+      "close": 21529.12,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-24T00:00:00+00:00",
+      "close": 21368.08,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-25T00:00:00+00:00",
+      "close": 21559.04,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-26T00:00:00+00:00",
+      "close": 20241.05,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-27T00:00:00+00:00",
+      "close": 20037.6,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-28T00:00:00+00:00",
+      "close": 19555.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-29T00:00:00+00:00",
+      "close": 20285.73,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-30T00:00:00+00:00",
+      "close": 19811.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-08-31T00:00:00+00:00",
+      "close": 20050.02,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-01T00:00:00+00:00",
+      "close": 20131.46,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-02T00:00:00+00:00",
+      "close": 19951.86,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-03T00:00:00+00:00",
+      "close": 19831.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-04T00:00:00+00:00",
+      "close": 20000.3,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-05T00:00:00+00:00",
+      "close": 19796.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-06T00:00:00+00:00",
+      "close": 18790.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-07T00:00:00+00:00",
+      "close": 19292.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-08T00:00:00+00:00",
+      "close": 19319.77,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-09T00:00:00+00:00",
+      "close": 21360.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-10T00:00:00+00:00",
+      "close": 21648.34,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-11T00:00:00+00:00",
+      "close": 21826.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-12T00:00:00+00:00",
+      "close": 22395.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-13T00:00:00+00:00",
+      "close": 20173.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-14T00:00:00+00:00",
+      "close": 20226.71,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-15T00:00:00+00:00",
+      "close": 19701.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-16T00:00:00+00:00",
+      "close": 19803.3,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-17T00:00:00+00:00",
+      "close": 20113.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-18T00:00:00+00:00",
+      "close": 19416.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-19T00:00:00+00:00",
+      "close": 19537.02,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-20T00:00:00+00:00",
+      "close": 18875.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-21T00:00:00+00:00",
+      "close": 18461.36,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-22T00:00:00+00:00",
+      "close": 19401.63,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-23T00:00:00+00:00",
+      "close": 19289.91,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-24T00:00:00+00:00",
+      "close": 18920.5,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-25T00:00:00+00:00",
+      "close": 18807.38,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-26T00:00:00+00:00",
+      "close": 19227.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-27T00:00:00+00:00",
+      "close": 19079.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-28T00:00:00+00:00",
+      "close": 19412.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-29T00:00:00+00:00",
+      "close": 19591.51,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-09-30T00:00:00+00:00",
+      "close": 19422.61,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-01T00:00:00+00:00",
+      "close": 19310.95,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-02T00:00:00+00:00",
+      "close": 19056.8,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-03T00:00:00+00:00",
+      "close": 19629.08,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-04T00:00:00+00:00",
+      "close": 20337.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-05T00:00:00+00:00",
+      "close": 20158.26,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-06T00:00:00+00:00",
+      "close": 19960.67,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-07T00:00:00+00:00",
+      "close": 19530.09,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-08T00:00:00+00:00",
+      "close": 19417.96,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-09T00:00:00+00:00",
+      "close": 19439.02,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-10T00:00:00+00:00",
+      "close": 19131.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-11T00:00:00+00:00",
+      "close": 19060.0,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-12T00:00:00+00:00",
+      "close": 19155.53,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-13T00:00:00+00:00",
+      "close": 19375.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-14T00:00:00+00:00",
+      "close": 19176.93,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-15T00:00:00+00:00",
+      "close": 19069.39,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-16T00:00:00+00:00",
+      "close": 19262.98,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-17T00:00:00+00:00",
+      "close": 19549.86,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-18T00:00:00+00:00",
+      "close": 19327.44,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-19T00:00:00+00:00",
+      "close": 19123.97,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-20T00:00:00+00:00",
+      "close": 19041.92,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-21T00:00:00+00:00",
+      "close": 19164.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-22T00:00:00+00:00",
+      "close": 19204.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-23T00:00:00+00:00",
+      "close": 19570.4,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-24T00:00:00+00:00",
+      "close": 19329.72,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-25T00:00:00+00:00",
+      "close": 20080.07,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-26T00:00:00+00:00",
+      "close": 20771.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-27T00:00:00+00:00",
+      "close": 20295.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-28T00:00:00+00:00",
+      "close": 20591.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-29T00:00:00+00:00",
+      "close": 20809.67,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-30T00:00:00+00:00",
+      "close": 20627.48,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-10-31T00:00:00+00:00",
+      "close": 20490.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-01T00:00:00+00:00",
+      "close": 20483.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-02T00:00:00+00:00",
+      "close": 20151.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-03T00:00:00+00:00",
+      "close": 20207.82,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-04T00:00:00+00:00",
+      "close": 21148.52,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-05T00:00:00+00:00",
+      "close": 21299.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-06T00:00:00+00:00",
+      "close": 20905.58,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-07T00:00:00+00:00",
+      "close": 20591.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-08T00:00:00+00:00",
+      "close": 18547.23,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-09T00:00:00+00:00",
+      "close": 15922.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-10T00:00:00+00:00",
+      "close": 17601.15,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-11T00:00:00+00:00",
+      "close": 17070.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-12T00:00:00+00:00",
+      "close": 16812.08,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-13T00:00:00+00:00",
+      "close": 16329.85,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-14T00:00:00+00:00",
+      "close": 16619.46,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-15T00:00:00+00:00",
+      "close": 16900.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-16T00:00:00+00:00",
+      "close": 16662.76,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-17T00:00:00+00:00",
+      "close": 16692.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-18T00:00:00+00:00",
+      "close": 16700.45,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-19T00:00:00+00:00",
+      "close": 16700.68,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-20T00:00:00+00:00",
+      "close": 16280.23,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-21T00:00:00+00:00",
+      "close": 15781.29,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-22T00:00:00+00:00",
+      "close": 16226.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-23T00:00:00+00:00",
+      "close": 16603.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-24T00:00:00+00:00",
+      "close": 16598.95,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-25T00:00:00+00:00",
+      "close": 16522.14,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-26T00:00:00+00:00",
+      "close": 16458.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-27T00:00:00+00:00",
+      "close": 16428.78,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-28T00:00:00+00:00",
+      "close": 16212.91,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-29T00:00:00+00:00",
+      "close": 16442.53,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-11-30T00:00:00+00:00",
+      "close": 17163.64,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-01T00:00:00+00:00",
+      "close": 16977.37,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-02T00:00:00+00:00",
+      "close": 17092.74,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-03T00:00:00+00:00",
+      "close": 16885.2,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-04T00:00:00+00:00",
+      "close": 17105.7,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-05T00:00:00+00:00",
+      "close": 16966.35,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-06T00:00:00+00:00",
+      "close": 17088.96,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-07T00:00:00+00:00",
+      "close": 16836.64,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-08T00:00:00+00:00",
+      "close": 17224.1,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-09T00:00:00+00:00",
+      "close": 17128.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-10T00:00:00+00:00",
+      "close": 17127.49,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-11T00:00:00+00:00",
+      "close": 17085.05,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-12T00:00:00+00:00",
+      "close": 17209.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-13T00:00:00+00:00",
+      "close": 17774.7,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-14T00:00:00+00:00",
+      "close": 17803.15,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-15T00:00:00+00:00",
+      "close": 17356.34,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-16T00:00:00+00:00",
+      "close": 16632.12,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-17T00:00:00+00:00",
+      "close": 16776.52,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-18T00:00:00+00:00",
+      "close": 16738.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-19T00:00:00+00:00",
+      "close": 16438.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-20T00:00:00+00:00",
+      "close": 16895.56,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-21T00:00:00+00:00",
+      "close": 16824.67,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-22T00:00:00+00:00",
+      "close": 16821.43,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-23T00:00:00+00:00",
+      "close": 16778.5,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-24T00:00:00+00:00",
+      "close": 16836.12,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-25T00:00:00+00:00",
+      "close": 16832.11,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-26T00:00:00+00:00",
+      "close": 16919.39,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-27T00:00:00+00:00",
+      "close": 16706.36,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-28T00:00:00+00:00",
+      "close": 16547.31,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-29T00:00:00+00:00",
+      "close": 16633.47,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-30T00:00:00+00:00",
+      "close": 16607.48,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2022-12-31T00:00:00+00:00",
+      "close": 16542.4,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-01T00:00:00+00:00",
+      "close": 16616.75,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-02T00:00:00+00:00",
+      "close": 16672.87,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-03T00:00:00+00:00",
+      "close": 16675.18,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-04T00:00:00+00:00",
+      "close": 16850.36,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-05T00:00:00+00:00",
+      "close": 16831.85,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-06T00:00:00+00:00",
+      "close": 16950.65,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-07T00:00:00+00:00",
+      "close": 16943.57,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-08T00:00:00+00:00",
+      "close": 17127.83,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-09T00:00:00+00:00",
+      "close": 17178.26,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-10T00:00:00+00:00",
+      "close": 17440.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-11T00:00:00+00:00",
+      "close": 17943.26,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-12T00:00:00+00:00",
+      "close": 18846.62,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-13T00:00:00+00:00",
+      "close": 19930.01,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-14T00:00:00+00:00",
+      "close": 20954.92,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-15T00:00:00+00:00",
+      "close": 20871.5,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-16T00:00:00+00:00",
+      "close": 21185.65,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-17T00:00:00+00:00",
+      "close": 21134.81,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-18T00:00:00+00:00",
+      "close": 20677.47,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-19T00:00:00+00:00",
+      "close": 21071.59,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-20T00:00:00+00:00",
+      "close": 22667.21,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-21T00:00:00+00:00",
+      "close": 22783.55,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-22T00:00:00+00:00",
+      "close": 22707.88,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-23T00:00:00+00:00",
+      "close": 22916.45,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-24T00:00:00+00:00",
+      "close": 22632.89,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-25T00:00:00+00:00",
+      "close": 23060.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-26T00:00:00+00:00",
+      "close": 23009.65,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-27T00:00:00+00:00",
+      "close": 23074.16,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-28T00:00:00+00:00",
+      "close": 23022.6,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-29T00:00:00+00:00",
+      "close": 23742.3,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-30T00:00:00+00:00",
+      "close": 22826.15,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-01-31T00:00:00+00:00",
+      "close": 23125.13,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-01T00:00:00+00:00",
+      "close": 23732.66,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-02T00:00:00+00:00",
+      "close": 23488.94,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-03T00:00:00+00:00",
+      "close": 23431.9,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-04T00:00:00+00:00",
+      "close": 23326.84,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-05T00:00:00+00:00",
+      "close": 22932.91,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-06T00:00:00+00:00",
+      "close": 22762.52,
+      "position": 0.0,
+      "equity": 1.0
+    },
+    {
+      "timestamp": "2023-02-07T00:00:00+00:00",
+      "close": 23240.46,
+      "position": 1.0,
+      "equity": 0.9985
+    },
+    {
+      "timestamp": "2023-02-08T00:00:00+00:00",
+      "close": 22963.0,
+      "position": 1.0,
+      "equity": 0.986579245849695
+    },
+    {
+      "timestamp": "2023-02-09T00:00:00+00:00",
+      "close": 21796.35,
+      "position": 1.0,
+      "equity": 0.9364554520435483
+    },
+    {
+      "timestamp": "2023-02-10T00:00:00+00:00",
+      "close": 21625.19,
+      "position": 1.0,
+      "equity": 0.9291017568068792
+    },
+    {
+      "timestamp": "2023-02-11T00:00:00+00:00",
+      "close": 21862.55,
+      "position": 1.0,
+      "equity": 0.9392996599464901
+    },
+    {
+      "timestamp": "2023-02-12T00:00:00+00:00",
+      "close": 21783.54,
+      "position": 1.0,
+      "equity": 0.9359050849251696
+    },
+    {
+      "timestamp": "2023-02-13T00:00:00+00:00",
+      "close": 21773.97,
+      "position": 1.0,
+      "equity": 0.9354939207313455
+    },
+    {
+      "timestamp": "2023-02-14T00:00:00+00:00",
+      "close": 22199.84,
+      "position": 1.0,
+      "equity": 0.9537909421758435
+    },
+    {
+      "timestamp": "2023-02-15T00:00:00+00:00",
+      "close": 24324.05,
+      "position": 1.0,
+      "equity": 1.0450552151291328
+    },
+    {
+      "timestamp": "2023-02-16T00:00:00+00:00",
+      "close": 23517.72,
+      "position": 1.0,
+      "equity": 1.0104121613771848
+    },
+    {
+      "timestamp": "2023-02-17T00:00:00+00:00",
+      "close": 24569.97,
+      "position": 1.0,
+      "equity": 1.0556208889583085
+    },
+    {
+      "timestamp": "2023-02-18T00:00:00+00:00",
+      "close": 24631.95,
+      "position": 1.0,
+      "equity": 1.058283789348404
+    },
+    {
+      "timestamp": "2023-02-19T00:00:00+00:00",
+      "close": 24271.76,
+      "position": 1.0,
+      "equity": 1.0428086345967338
+    },
+    {
+      "timestamp": "2023-02-20T00:00:00+00:00",
+      "close": 24842.2,
+      "position": 1.0,
+      "equity": 1.067316942091508
+    },
+    {
+      "timestamp": "2023-02-21T00:00:00+00:00",
+      "close": 24452.16,
+      "position": 1.0,
+      "equity": 1.050559315951578
+    },
+    {
+      "timestamp": "2023-02-22T00:00:00+00:00",
+      "close": 24182.21,
+      "position": 1.0,
+      "equity": 1.038961220431954
+    },
+    {
+      "timestamp": "2023-02-23T00:00:00+00:00",
+      "close": 23940.2,
+      "position": 1.0,
+      "equity": 1.0285635353172877
+    },
+    {
+      "timestamp": "2023-02-24T00:00:00+00:00",
+      "close": 23185.29,
+      "position": 1.0,
+      "equity": 0.9961296835346638
+    },
+    {
+      "timestamp": "2023-02-25T00:00:00+00:00",
+      "close": 23157.07,
+      "position": 1.0,
+      "equity": 0.9949172432473373
+    },
+    {
+      "timestamp": "2023-02-26T00:00:00+00:00",
+      "close": 23554.85,
+      "position": 1.0,
+      "equity": 1.0120074097070373
+    },
+    {
+      "timestamp": "2023-02-27T00:00:00+00:00",
+      "close": 23492.09,
+      "position": 1.0,
+      "equity": 1.0093109975017711
+    },
+    {
+      "timestamp": "2023-02-28T00:00:00+00:00",
+      "close": 23141.57,
+      "position": 1.0,
+      "equity": 0.9942513033304853
+    },
+    {
+      "timestamp": "2023-03-01T00:00:00+00:00",
+      "close": 23628.97,
+      "position": 1.0,
+      "equity": 1.0151918914255573
+    },
+    {
+      "timestamp": "2023-03-02T00:00:00+00:00",
+      "close": 23465.32,
+      "position": 1.0,
+      "equity": 1.0081608548195693
+    },
+    {
+      "timestamp": "2023-03-03T00:00:00+00:00",
+      "close": 22354.34,
+      "position": 1.0,
+      "equity": 0.9604288594115611
+    },
+    {
+      "timestamp": "2023-03-04T00:00:00+00:00",
+      "close": 22346.57,
+      "position": 1.0,
+      "equity": 0.9600950301758231
+    },
+    {
+      "timestamp": "2023-03-05T00:00:00+00:00",
+      "close": 22430.24,
+      "position": 1.0,
+      "equity": 0.9636898168108553
+    },
+    {
+      "timestamp": "2023-03-06T00:00:00+00:00",
+      "close": 22410.0,
+      "position": 1.0,
+      "equity": 0.9628202281710434
+    },
+    {
+      "timestamp": "2023-03-07T00:00:00+00:00",
+      "close": 22197.96,
+      "position": 1.0,
+      "equity": 0.9537101701085093
+    },
+    {
+      "timestamp": "2023-03-08T00:00:00+00:00",
+      "close": 21705.44,
+      "position": 1.0,
+      "equity": 0.9325496070215481
+    },
+    {
+      "timestamp": "2023-03-09T00:00:00+00:00",
+      "close": 20362.22,
+      "position": 1.0,
+      "equity": 0.8748396834658182
+    },
+    {
+      "timestamp": "2023-03-10T00:00:00+00:00",
+      "close": 20150.69,
+      "position": 1.0,
+      "equity": 0.8657515369747418
+    },
+    {
+      "timestamp": "2023-03-11T00:00:00+00:00",
+      "close": 20455.73,
+      "position": 1.0,
+      "equity": 0.8788572345383874
+    },
+    {
+      "timestamp": "2023-03-12T00:00:00+00:00",
+      "close": 21997.11,
+      "position": 1.0,
+      "equity": 0.945080877702077
+    },
+    {
+      "timestamp": "2023-03-13T00:00:00+00:00",
+      "close": 24113.48,
+      "position": 1.0,
+      "equity": 1.036008313949036
+    },
+    {
+      "timestamp": "2023-03-14T00:00:00+00:00",
+      "close": 24670.41,
+      "position": 1.0,
+      "equity": 1.0599361796195088
+    },
+    {
+      "timestamp": "2023-03-15T00:00:00+00:00",
+      "close": 24285.66,
+      "position": 1.0,
+      "equity": 1.0434058323286204
+    },
+    {
+      "timestamp": "2023-03-16T00:00:00+00:00",
+      "close": 24998.78,
+      "position": 1.0,
+      "equity": 1.0740442241676804
+    },
+    {
+      "timestamp": "2023-03-17T00:00:00+00:00",
+      "close": 27395.13,
+      "position": 1.0,
+      "equity": 1.1770006835062652
+    },
+    {
+      "timestamp": "2023-03-18T00:00:00+00:00",
+      "close": 26907.49,
+      "position": 1.0,
+      "equity": 1.1560497840834483
+    },
+    {
+      "timestamp": "2023-03-19T00:00:00+00:00",
+      "close": 27972.87,
+      "position": 1.0,
+      "equity": 1.2018226272199437
+    },
+    {
+      "timestamp": "2023-03-20T00:00:00+00:00",
+      "close": 27717.01,
+      "position": 1.0,
+      "equity": 1.190829892566671
+    },
+    {
+      "timestamp": "2023-03-21T00:00:00+00:00",
+      "close": 28105.47,
+      "position": 1.0,
+      "equity": 1.2075196357989477
+    },
+    {
+      "timestamp": "2023-03-22T00:00:00+00:00",
+      "close": 27250.97,
+      "position": 1.0,
+      "equity": 1.1708070126408863
+    },
+    {
+      "timestamp": "2023-03-23T00:00:00+00:00",
+      "close": 28295.41,
+      "position": 1.0,
+      "equity": 1.2156801924316478
+    },
+    {
+      "timestamp": "2023-03-24T00:00:00+00:00",
+      "close": 27454.47,
+      "position": 1.0,
+      "equity": 1.179550159291168
+    },
+    {
+      "timestamp": "2023-03-25T00:00:00+00:00",
+      "close": 27462.95,
+      "position": 1.0,
+      "equity": 1.1799144928714842
+    },
+    {
+      "timestamp": "2023-03-26T00:00:00+00:00",
+      "close": 27968.05,
+      "position": 1.0,
+      "equity": 1.2016155413877356
+    },
+    {
+      "timestamp": "2023-03-27T00:00:00+00:00",
+      "close": 27124.91,
+      "position": 1.0,
+      "equity": 1.1653909877429283
+    },
+    {
+      "timestamp": "2023-03-28T00:00:00+00:00",
+      "close": 27261.07,
+      "position": 1.0,
+      "equity": 1.1712409476834802
+    },
+    {
+      "timestamp": "2023-03-29T00:00:00+00:00",
+      "close": 28348.6,
+      "position": 1.0,
+      "equity": 1.2179654404430897
+    },
+    {
+      "timestamp": "2023-03-30T00:00:00+00:00",
+      "close": 28028.53,
+      "position": 1.0,
+      "equity": 1.204213995979426
+    },
+    {
+      "timestamp": "2023-03-31T00:00:00+00:00",
+      "close": 28465.36,
+      "position": 1.0,
+      "equity": 1.2229819013909369
+    },
+    {
+      "timestamp": "2023-04-01T00:00:00+00:00",
+      "close": 28452.73,
+      "position": 1.0,
+      "equity": 1.2224392677683664
+    },
+    {
+      "timestamp": "2023-04-02T00:00:00+00:00",
+      "close": 28171.87,
+      "position": 1.0,
+      "equity": 1.21037243647501
+    },
+    {
+      "timestamp": "2023-04-03T00:00:00+00:00",
+      "close": 27800.0,
+      "position": 1.0,
+      "equity": 1.1943954637730927
+    },
+    {
+      "timestamp": "2023-04-04T00:00:00+00:00",
+      "close": 28165.47,
+      "position": 1.0,
+      "equity": 1.2100974677351486
+    },
+    {
+      "timestamp": "2023-04-05T00:00:00+00:00",
+      "close": 28170.01,
+      "position": 1.0,
+      "equity": 1.2102925236849877
+    },
+    {
+      "timestamp": "2023-04-06T00:00:00+00:00",
+      "close": 28033.82,
+      "position": 1.0,
+      "equity": 1.2044412748284676
+    },
+    {
+      "timestamp": "2023-04-07T00:00:00+00:00",
+      "close": 27906.33,
+      "position": 1.0,
+      "equity": 1.1989638116026968
+    },
+    {
+      "timestamp": "2023-04-08T00:00:00+00:00",
+      "close": 27938.38,
+      "position": 1.0,
+      "equity": 1.2003408034952843
+    },
+    {
+      "timestamp": "2023-04-09T00:00:00+00:00",
+      "close": 28323.76,
+      "position": 1.0,
+      "equity": 1.2168982180215027
+    },
+    {
+      "timestamp": "2023-04-10T00:00:00+00:00",
+      "close": 29637.34,
+      "position": 1.0,
+      "equity": 1.2733346926007496
+    },
+    {
+      "timestamp": "2023-04-11T00:00:00+00:00",
+      "close": 30200.42,
+      "position": 1.0,
+      "equity": 1.297526786044683
+    },
+    {
+      "timestamp": "2023-04-12T00:00:00+00:00",
+      "close": 29888.07,
+      "position": 1.0,
+      "equity": 1.2841070226234772
+    },
+    {
+      "timestamp": "2023-04-13T00:00:00+00:00",
+      "close": 30373.84,
+      "position": 1.0,
+      "equity": 1.304977579617616
+    },
+    {
+      "timestamp": "2023-04-14T00:00:00+00:00",
+      "close": 30466.93,
+      "position": 1.0,
+      "equity": 1.3089770858666319
+    },
+    {
+      "timestamp": "2023-04-15T00:00:00+00:00",
+      "close": 30295.09,
+      "position": 1.0,
+      "equity": 1.3015941752013525
+    },
+    {
+      "timestamp": "2023-04-16T00:00:00+00:00",
+      "close": 30304.65,
+      "position": 1.0,
+      "equity": 1.3020049097565205
+    },
+    {
+      "timestamp": "2023-04-17T00:00:00+00:00",
+      "close": 29430.27,
+      "position": 1.0,
+      "equity": 1.2644381649502645
+    },
+    {
+      "timestamp": "2023-04-18T00:00:00+00:00",
+      "close": 30380.01,
+      "position": 1.0,
+      "equity": 1.3052426666683887
+    },
+    {
+      "timestamp": "2023-04-19T00:00:00+00:00",
+      "close": 28797.1,
+      "position": 1.0,
+      "equity": 1.237234734166192
+    },
+    {
+      "timestamp": "2023-04-20T00:00:00+00:00",
+      "close": 28243.65,
+      "position": 1.0,
+      "equity": 1.2134563827480187
+    },
+    {
+      "timestamp": "2023-04-21T00:00:00+00:00",
+      "close": 27262.84,
+      "position": 1.0,
+      "equity": 1.1713169937255983
+    },
+    {
+      "timestamp": "2023-04-22T00:00:00+00:00",
+      "close": 27816.85,
+      "position": 1.0,
+      "equity": 1.1951194049085094
+    },
+    {
+      "timestamp": "2023-04-23T00:00:00+00:00",
+      "close": 27590.6,
+      "position": 1.0,
+      "equity": 1.1853988303157517
+    },
+    {
+      "timestamp": "2023-04-24T00:00:00+00:00",
+      "close": 27510.93,
+      "position": 1.0,
+      "equity": 1.181975899143133
+    },
+    {
+      "timestamp": "2023-04-25T00:00:00+00:00",
+      "close": 28300.79,
+      "position": 1.0,
+      "equity": 1.215911338028594
+    },
+    {
+      "timestamp": "2023-04-26T00:00:00+00:00",
+      "close": 28415.29,
+      "position": 1.0,
+      "equity": 1.2208307006401773
+    },
+    {
+      "timestamp": "2023-04-27T00:00:00+00:00",
+      "close": 29472.77,
+      "position": 1.0,
+      "equity": 1.2662641292384065
+    },
+    {
+      "timestamp": "2023-04-28T00:00:00+00:00",
+      "close": 29311.7,
+      "position": 1.0,
+      "equity": 1.2593439394056751
+    },
+    {
+      "timestamp": "2023-04-29T00:00:00+00:00",
+      "close": 29230.45,
+      "position": 1.0,
+      "equity": 1.255853125325403
+    },
+    {
+      "timestamp": "2023-04-30T00:00:00+00:00",
+      "close": 29233.21,
+      "position": 1.0,
+      "equity": 1.2559717055944684
+    },
+    {
+      "timestamp": "2023-05-01T00:00:00+00:00",
+      "close": 28068.26,
+      "position": 1.0,
+      "equity": 1.2059209503598474
+    },
+    {
+      "timestamp": "2023-05-02T00:00:00+00:00",
+      "close": 28669.86,
+      "position": 1.0,
+      "equity": 1.231768011906822
+    },
+    {
+      "timestamp": "2023-05-03T00:00:00+00:00",
+      "close": 29026.16,
+      "position": 1.0,
+      "equity": 1.247076037221295
+    },
+    {
+      "timestamp": "2023-05-04T00:00:00+00:00",
+      "close": 28838.16,
+      "position": 1.0,
+      "equity": 1.2389988304878654
+    },
+    {
+      "timestamp": "2023-05-05T00:00:00+00:00",
+      "close": 29505.61,
+      "position": 1.0,
+      "equity": 1.2676750625848205
+    },
+    {
+      "timestamp": "2023-05-06T00:00:00+00:00",
+      "close": 28848.2,
+      "position": 1.0,
+      "equity": 1.2394301876985232
+    },
+    {
+      "timestamp": "2023-05-07T00:00:00+00:00",
+      "close": 28430.1,
+      "position": 1.0,
+      "equity": 1.221466995489763
+    },
+    {
+      "timestamp": "2023-05-08T00:00:00+00:00",
+      "close": 27668.79,
+      "position": 1.0,
+      "equity": 1.1887581749672778
+    },
+    {
+      "timestamp": "2023-05-09T00:00:00+00:00",
+      "close": 27628.27,
+      "position": 1.0,
+      "equity": 1.18701727913303
+    },
+    {
+      "timestamp": "2023-05-10T00:00:00+00:00",
+      "close": 27598.75,
+      "position": 1.0,
+      "equity": 1.185748985820419
+    },
+    {
+      "timestamp": "2023-05-11T00:00:00+00:00",
+      "close": 26968.62,
+      "position": 1.0,
+      "equity": 1.158676165187781
+    },
+    {
+      "timestamp": "2023-05-12T00:00:00+00:00",
+      "close": 26795.01,
+      "position": 1.0,
+      "equity": 1.1512172084803838
+    },
+    {
+      "timestamp": "2023-05-13T00:00:00+00:00",
+      "close": 26775.28,
+      "position": 1.0,
+      "equity": 1.1503695314120297
+    },
+    {
+      "timestamp": "2023-05-14T00:00:00+00:00",
+      "close": 26917.62,
+      "position": 1.0,
+      "equity": 1.1564850080420104
+    },
+    {
+      "timestamp": "2023-05-15T00:00:00+00:00",
+      "close": 27162.14,
+      "position": 1.0,
+      "equity": 1.166990532459341
+    },
+    {
+      "timestamp": "2023-05-16T00:00:00+00:00",
+      "close": 27033.84,
+      "position": 1.0,
+      "equity": 1.1614782685024314
+    },
+    {
+      "timestamp": "2023-05-17T00:00:00+00:00",
+      "close": 27405.61,
+      "position": 1.0,
+      "equity": 1.1774509448177886
+    },
+    {
+      "timestamp": "2023-05-18T00:00:00+00:00",
+      "close": 26821.28,
+      "position": 1.0,
+      "equity": 1.1523458692297837
+    },
+    {
+      "timestamp": "2023-05-19T00:00:00+00:00",
+      "close": 26880.26,
+      "position": 1.0,
+      "equity": 1.1548798780230691
+    },
+    {
+      "timestamp": "2023-05-20T00:00:00+00:00",
+      "close": 27102.43,
+      "position": 1.0,
+      "equity": 1.1644251600441653
+    },
+    {
+      "timestamp": "2023-05-21T00:00:00+00:00",
+      "close": 26747.78,
+      "position": 1.0,
+      "equity": 1.1491880251079376
+    },
+    {
+      "timestamp": "2023-05-22T00:00:00+00:00",
+      "close": 26849.27,
+      "position": 1.0,
+      "equity": 1.1535484278280217
+    },
+    {
+      "timestamp": "2023-05-23T00:00:00+00:00",
+      "close": 27219.61,
+      "position": 1.0,
+      "equity": 1.1694596658155658
+    },
+    {
+      "timestamp": "2023-05-24T00:00:00+00:00",
+      "close": 26329.01,
+      "position": 1.0,
+      "equity": 1.1311960471092235
+    },
+    {
+      "timestamp": "2023-05-25T00:00:00+00:00",
+      "close": 26473.79,
+      "position": 1.0,
+      "equity": 1.1374163555712766
+    },
+    {
+      "timestamp": "2023-05-26T00:00:00+00:00",
+      "close": 26705.92,
+      "position": 1.0,
+      "equity": 1.1473895576937818
+    },
+    {
+      "timestamp": "2023-05-27T00:00:00+00:00",
+      "close": 26854.27,
+      "position": 1.0,
+      "equity": 1.1537632471560386
+    },
+    {
+      "timestamp": "2023-05-28T00:00:00+00:00",
+      "close": 28065.0,
+      "position": 1.0,
+      "equity": 1.205780888157981
+    },
+    {
+      "timestamp": "2023-05-29T00:00:00+00:00",
+      "close": 27736.4,
+      "position": 1.0,
+      "equity": 1.1916629619207209
+    },
+    {
+      "timestamp": "2023-05-30T00:00:00+00:00",
+      "close": 27694.4,
+      "position": 1.0,
+      "equity": 1.1898584795653802
+    },
+    {
+      "timestamp": "2023-05-31T00:00:00+00:00",
+      "close": 27210.35,
+      "position": 1.0,
+      "equity": 1.1690618204200791
+    },
+    {
+      "timestamp": "2023-06-01T00:00:00+00:00",
+      "close": 26817.93,
+      "position": 1.0,
+      "equity": 1.1522019402800132
+    },
+    {
+      "timestamp": "2023-06-02T00:00:00+00:00",
+      "close": 27242.59,
+      "position": 1.0,
+      "equity": 1.1704469754471314
+    },
+    {
+      "timestamp": "2023-06-03T00:00:00+00:00",
+      "close": 27069.22,
+      "position": 1.0,
+      "equity": 1.1629983300674789
+    },
+    {
+      "timestamp": "2023-06-04T00:00:00+00:00",
+      "close": 27115.21,
+      "position": 1.0,
+      "equity": 1.1649742382465769
+    },
+    {
+      "timestamp": "2023-06-05T00:00:00+00:00",
+      "close": 25728.2,
+      "position": 1.0,
+      "equity": 1.1053829270160762
+    },
+    {
+      "timestamp": "2023-06-06T00:00:00+00:00",
+      "close": 27230.08,
+      "position": 1.0,
+      "equity": 1.1699094974884336
+    },
+    {
+      "timestamp": "2023-06-07T00:00:00+00:00",
+      "close": 26339.34,
+      "position": 1.0,
+      "equity": 1.1316398638409066
+    },
+    {
+      "timestamp": "2023-06-08T00:00:00+00:00",
+      "close": 26498.61,
+      "position": 1.0,
+      "equity": 1.138482718715552
+    },
+    {
+      "timestamp": "2023-06-09T00:00:00+00:00",
+      "close": 26477.81,
+      "position": 1.0,
+      "equity": 1.1375890703110023
+    },
+    {
+      "timestamp": "2023-06-10T00:00:00+00:00",
+      "close": 25841.21,
+      "position": 1.0,
+      "equity": 1.1102382734679104
+    },
+    {
+      "timestamp": "2023-06-11T00:00:00+00:00",
+      "close": 25925.55,
+      "position": 1.0,
+      "equity": 1.1138618458928968
+    },
+    {
+      "timestamp": "2023-06-12T00:00:00+00:00",
+      "close": 25905.19,
+      "position": 1.0,
+      "equity": 1.1129871015892125
+    },
+    {
+      "timestamp": "2023-06-13T00:00:00+00:00",
+      "close": 25934.25,
+      "position": 1.0,
+      "equity": 1.114235631523646
+    },
+    {
+      "timestamp": "2023-06-14T00:00:00+00:00",
+      "close": 25128.6,
+      "position": 1.0,
+      "equity": 1.079621793200308
+    },
+    {
+      "timestamp": "2023-06-15T00:00:00+00:00",
+      "close": 25598.49,
+      "position": 1.0,
+      "equity": 1.0998100840086658
+    },
+    {
+      "timestamp": "2023-06-16T00:00:00+00:00",
+      "close": 26345.0,
+      "position": 1.0,
+      "equity": 1.1318830393202217
+    },
+    {
+      "timestamp": "2023-06-17T00:00:00+00:00",
+      "close": 26516.99,
+      "position": 1.0,
+      "equity": 1.1392723945653418
+    },
+    {
+      "timestamp": "2023-06-18T00:00:00+00:00",
+      "close": 26339.97,
+      "position": 1.0,
+      "equity": 1.131666931076237
+    },
+    {
+      "timestamp": "2023-06-19T00:00:00+00:00",
+      "close": 26844.35,
+      "position": 1.0,
+      "equity": 1.1533370456092538
+    },
+    {
+      "timestamp": "2023-06-20T00:00:00+00:00",
+      "close": 28307.99,
+      "position": 1.0,
+      "equity": 1.2162206778609392
+    },
+    {
+      "timestamp": "2023-06-21T00:00:00+00:00",
+      "close": 29993.89,
+      "position": 1.0,
+      "equity": 1.2886534588816247
+    },
+    {
+      "timestamp": "2023-06-22T00:00:00+00:00",
+      "close": 29884.92,
+      "position": 1.0,
+      "equity": 1.2839716864468278
+    },
+    {
+      "timestamp": "2023-06-23T00:00:00+00:00",
+      "close": 30688.5,
+      "position": 1.0,
+      "equity": 1.318496589568367
+    },
+    {
+      "timestamp": "2023-06-24T00:00:00+00:00",
+      "close": 30527.43,
+      "position": 1.0,
+      "equity": 1.3115763997356356
+    },
+    {
+      "timestamp": "2023-06-25T00:00:00+00:00",
+      "close": 30462.66,
+      "position": 1.0,
+      "equity": 1.3087936301605065
+    },
+    {
+      "timestamp": "2023-06-26T00:00:00+00:00",
+      "close": 30267.99,
+      "position": 1.0,
+      "equity": 1.3004298544435027
+    },
+    {
+      "timestamp": "2023-06-27T00:00:00+00:00",
+      "close": 30692.44,
+      "position": 1.0,
+      "equity": 1.318665867198844
+    },
+    {
+      "timestamp": "2023-06-28T00:00:00+00:00",
+      "close": 30077.41,
+      "position": 1.0,
+      "equity": 1.2922418009368164
+    },
+    {
+      "timestamp": "2023-06-29T00:00:00+00:00",
+      "close": 30447.31,
+      "position": 1.0,
+      "equity": 1.308134134823495
+    },
+    {
+      "timestamp": "2023-06-30T00:00:00+00:00",
+      "close": 30472.0,
+      "position": 1.0,
+      "equity": 1.3091949126652416
+    },
+    {
+      "timestamp": "2023-07-01T00:00:00+00:00",
+      "close": 30585.9,
+      "position": 1.0,
+      "equity": 1.314088496957463
+    },
+    {
+      "timestamp": "2023-07-02T00:00:00+00:00",
+      "close": 30617.03,
+      "position": 1.0,
+      "equity": 1.3154259620936954
+    },
+    {
+      "timestamp": "2023-07-03T00:00:00+00:00",
+      "close": 31156.2,
+      "position": 1.0,
+      "equity": 1.3385907895110531
+    },
+    {
+      "timestamp": "2023-07-04T00:00:00+00:00",
+      "close": 30766.51,
+      "position": 1.0,
+      "equity": 1.3218482007240842
+    },
+    {
+      "timestamp": "2023-07-05T00:00:00+00:00",
+      "close": 30504.81,
+      "position": 1.0,
+      "equity": 1.310604557095688
+    },
+    {
+      "timestamp": "2023-07-06T00:00:00+00:00",
+      "close": 29895.43,
+      "position": 1.0,
+      "equity": 1.2844232366743191
+    },
+    {
+      "timestamp": "2023-07-07T00:00:00+00:00",
+      "close": 30344.7,
+      "position": 1.0,
+      "equity": 1.3037256125739356
+    },
+    {
+      "timestamp": "2023-07-08T00:00:00+00:00",
+      "close": 30284.63,
+      "position": 1.0,
+      "equity": 1.3011447731671424
+    },
+    {
+      "timestamp": "2023-07-09T00:00:00+00:00",
+      "close": 30160.71,
+      "position": 1.0,
+      "equity": 1.2958206909415753
+    },
+    {
+      "timestamp": "2023-07-10T00:00:00+00:00",
+      "close": 30411.57,
+      "position": 1.0,
+      "equity": 1.3065986062668313
+    },
+    {
+      "timestamp": "2023-07-11T00:00:00+00:00",
+      "close": 30622.1,
+      "position": 1.0,
+      "equity": 1.3156437888923045
+    },
+    {
+      "timestamp": "2023-07-12T00:00:00+00:00",
+      "close": 30380.0,
+      "position": 1.0,
+      "equity": 1.3052422370297339
+    },
+    {
+      "timestamp": "2023-07-13T00:00:00+00:00",
+      "close": 31454.23,
+      "position": 1.0,
+      "equity": 1.351395310376819
+    },
+    {
+      "timestamp": "2023-07-14T00:00:00+00:00",
+      "close": 30312.01,
+      "position": 1.0,
+      "equity": 1.302321123807362
+    },
+    {
+      "timestamp": "2023-07-15T00:00:00+00:00",
+      "close": 30289.52,
+      "position": 1.0,
+      "equity": 1.3013548664699428
+    },
+    {
+      "timestamp": "2023-07-16T00:00:00+00:00",
+      "close": 30231.99,
+      "position": 1.0,
+      "equity": 1.298883155281782
+    },
+    {
+      "timestamp": "2023-07-17T00:00:00+00:00",
+      "close": 30138.0,
+      "position": 1.0,
+      "equity": 1.2948449815537233
+    },
+    {
+      "timestamp": "2023-07-18T00:00:00+00:00",
+      "close": 29859.13,
+      "position": 1.0,
+      "equity": 1.2828636483529174
+    },
+    {
+      "timestamp": "2023-07-19T00:00:00+00:00",
+      "close": 29909.21,
+      "position": 1.0,
+      "equity": 1.285015278742333
+    },
+    {
+      "timestamp": "2023-07-20T00:00:00+00:00",
+      "close": 29800.0,
+      "position": 1.0,
+      "equity": 1.2803231949797913
+    },
+    {
+      "timestamp": "2023-07-21T00:00:00+00:00",
+      "close": 29901.72,
+      "position": 1.0,
+      "equity": 1.2846934793889642
+    },
+    {
+      "timestamp": "2023-07-22T00:00:00+00:00",
+      "close": 29794.0,
+      "position": 1.0,
+      "equity": 1.2800654117861714
+    },
+    {
+      "timestamp": "2023-07-23T00:00:00+00:00",
+      "close": 30083.75,
+      "position": 1.0,
+      "equity": 1.2925141918447418
+    },
+    {
+      "timestamp": "2023-07-24T00:00:00+00:00",
+      "close": 29176.5,
+      "position": 1.0,
+      "equity": 1.2535352247761038
+    },
+    {
+      "timestamp": "2023-07-25T00:00:00+00:00",
+      "close": 29228.91,
+      "position": 1.0,
+      "equity": 1.2557869609723753
+    },
+    {
+      "timestamp": "2023-07-26T00:00:00+00:00",
+      "close": 29351.96,
+      "position": 1.0,
+      "equity": 1.2610736646348675
+    },
+    {
+      "timestamp": "2023-07-27T00:00:00+00:00",
+      "close": 29222.78,
+      "position": 1.0,
+      "equity": 1.255523592476227
+    },
+    {
+      "timestamp": "2023-07-28T00:00:00+00:00",
+      "close": 29314.14,
+      "position": 1.0,
+      "equity": 1.259448771237749
+    },
+    {
+      "timestamp": "2023-07-29T00:00:00+00:00",
+      "close": 29352.9,
+      "position": 1.0,
+      "equity": 1.2611140506685348
+    },
+    {
+      "timestamp": "2023-07-30T00:00:00+00:00",
+      "close": 29281.09,
+      "position": 1.0,
+      "equity": 1.2580288154795582
+    },
+    {
+      "timestamp": "2023-07-31T00:00:00+00:00",
+      "close": 29232.25,
+      "position": 1.0,
+      "equity": 1.2559304602834906
+    },
+    {
+      "timestamp": "2023-08-01T00:00:00+00:00",
+      "close": 29705.99,
+      "position": 1.0,
+      "equity": 1.2762841619744212
+    },
+    {
+      "timestamp": "2023-08-02T00:00:00+00:00",
+      "close": 29186.01,
+      "position": 1.0,
+      "equity": 1.2539438111379917
+    },
+    {
+      "timestamp": "2023-08-03T00:00:00+00:00",
+      "close": 29193.64,
+      "position": 1.0,
+      "equity": 1.2542716254325452
+    },
+    {
+      "timestamp": "2023-08-04T00:00:00+00:00",
+      "close": 29113.99,
+      "position": 1.0,
+      "equity": 1.2508495535372386
+    },
+    {
+      "timestamp": "2023-08-05T00:00:00+00:00",
+      "close": 29072.13,
+      "position": 1.0,
+      "equity": 1.2490510861230824
+    },
+    {
+      "timestamp": "2023-08-06T00:00:00+00:00",
+      "close": 29088.42,
+      "position": 1.0,
+      "equity": 1.2497509674937606
+    },
+    {
+      "timestamp": "2023-08-07T00:00:00+00:00",
+      "close": 29211.06,
+      "position": 1.0,
+      "equity": 1.2550200559713554
+    },
+    {
+      "timestamp": "2023-08-08T00:00:00+00:00",
+      "close": 29770.42,
+      "position": 1.0,
+      "equity": 1.2790523238352443
+    },
+    {
+      "timestamp": "2023-08-09T00:00:00+00:00",
+      "close": 29581.99,
+      "position": 1.0,
+      "equity": 1.2709566426396055
+    },
+    {
+      "timestamp": "2023-08-10T00:00:00+00:00",
+      "close": 29455.75,
+      "position": 1.0,
+      "equity": 1.2655328842458387
+    },
+    {
+      "timestamp": "2023-08-11T00:00:00+00:00",
+      "close": 29426.03,
+      "position": 1.0,
+      "equity": 1.2642559981601071
+    },
+    {
+      "timestamp": "2023-08-12T00:00:00+00:00",
+      "close": 29430.17,
+      "position": 1.0,
+      "equity": 1.264433868563705
+    },
+    {
+      "timestamp": "2023-08-13T00:00:00+00:00",
+      "close": 29303.84,
+      "position": 1.0,
+      "equity": 1.2590062434220342
+    },
+    {
+      "timestamp": "2023-08-14T00:00:00+00:00",
+      "close": 29430.93,
+      "position": 1.0,
+      "equity": 1.2644665211015638
+    },
+    {
+      "timestamp": "2023-08-15T00:00:00+00:00",
+      "close": 29200.0,
+      "position": 1.0,
+      "equity": 1.2545448756177824
+    },
+    {
+      "timestamp": "2023-08-16T00:00:00+00:00",
+      "close": 28730.51,
+      "position": 1.0,
+      "equity": 1.234373770355666
+    },
+    {
+      "timestamp": "2023-08-17T00:00:00+00:00",
+      "close": 26623.41,
+      "position": 1.0,
+      "equity": 1.14384460914285
+    },
+    {
+      "timestamp": "2023-08-18T00:00:00+00:00",
+      "close": 26054.0,
+      "position": 1.0,
+      "equity": 1.1193805544296473
+    },
+    {
+      "timestamp": "2023-08-19T00:00:00+00:00",
+      "close": 26100.01,
+      "position": 1.0,
+      "equity": 1.1213573218860575
+    },
+    {
+      "timestamp": "2023-08-20T00:00:00+00:00",
+      "close": 26189.99,
+      "position": 1.0,
+      "equity": 1.1252232105130469
+    },
+    {
+      "timestamp": "2023-08-21T00:00:00+00:00",
+      "close": 26126.92,
+      "position": 1.0,
+      "equity": 1.1225134795094436
+    },
+    {
+      "timestamp": "2023-08-22T00:00:00+00:00",
+      "close": 26056.0,
+      "position": 1.0,
+      "equity": 1.1194664821608542
+    },
+    {
+      "timestamp": "2023-08-23T00:00:00+00:00",
+      "close": 26432.72,
+      "position": 1.0,
+      "equity": 1.1356518296109477
+    },
+    {
+      "timestamp": "2023-08-24T00:00:00+00:00",
+      "close": 26180.05,
+      "position": 1.0,
+      "equity": 1.1247961496889496
+    },
+    {
+      "timestamp": "2023-08-25T00:00:00+00:00",
+      "close": 26060.01,
+      "position": 1.0,
+      "equity": 1.1196387672619235
+    },
+    {
+      "timestamp": "2023-08-26T00:00:00+00:00",
+      "close": 26017.37,
+      "position": 1.0,
+      "equity": 1.1178067880325966
+    },
+    {
+      "timestamp": "2023-08-27T00:00:00+00:00",
+      "close": 26101.77,
+      "position": 1.0,
+      "equity": 1.1214329382895192
+    },
+    {
+      "timestamp": "2023-08-28T00:00:00+00:00",
+      "close": 26120.0,
+      "position": 1.0,
+      "equity": 1.1222161695594681
+    },
+    {
+      "timestamp": "2023-08-29T00:00:00+00:00",
+      "close": 27716.34,
+      "position": 1.0,
+      "equity": 1.190801106776718
+    },
+    {
+      "timestamp": "2023-08-30T00:00:00+00:00",
+      "close": 27299.99,
+      "position": 1.0,
+      "equity": 1.1729131013327636
+    },
+    {
+      "timestamp": "2023-08-31T00:00:00+00:00",
+      "close": 25940.78,
+      "position": 1.0,
+      "equity": 1.114516185566036
+    },
+    {
+      "timestamp": "2023-09-01T00:00:00+00:00",
+      "close": 25805.05,
+      "position": 1.0,
+      "equity": 1.1086847000876934
+    },
+    {
+      "timestamp": "2023-09-02T00:00:00+00:00",
+      "close": 25869.51,
+      "position": 1.0,
+      "equity": 1.1114541508644853
+    },
+    {
+      "timestamp": "2023-09-03T00:00:00+00:00",
+      "close": 25971.21,
+      "position": 1.0,
+      "equity": 1.115823575996346
+    },
+    {
+      "timestamp": "2023-09-04T00:00:00+00:00",
+      "close": 25826.02,
+      "position": 1.0,
+      "equity": 1.1095856523493959
+    },
+    {
+      "timestamp": "2023-09-05T00:00:00+00:00",
+      "close": 25792.1,
+      "position": 1.0,
+      "equity": 1.1081283180281303
+    },
+    {
+      "timestamp": "2023-09-06T00:00:00+00:00",
+      "close": 25759.95,
+      "position": 1.0,
+      "equity": 1.1067470297489828
+    },
+    {
+      "timestamp": "2023-09-07T00:00:00+00:00",
+      "close": 26255.0,
+      "position": 1.0,
+      "equity": 1.1280162914159204
+    },
+    {
+      "timestamp": "2023-09-08T00:00:00+00:00",
+      "close": 25910.5,
+      "position": 1.0,
+      "equity": 1.1132152397155668
+    },
+    {
+      "timestamp": "2023-09-09T00:00:00+00:00",
+      "close": 25901.61,
+      "position": 1.0,
+      "equity": 1.1128332909503529
+    },
+    {
+      "timestamp": "2023-09-10T00:00:00+00:00",
+      "close": 25841.61,
+      "position": 1.0,
+      "equity": 1.110255459014152
+    },
+    {
+      "timestamp": "2023-09-11T00:00:00+00:00",
+      "close": 25162.52,
+      "position": 1.0,
+      "equity": 1.081079127521574
+    },
+    {
+      "timestamp": "2023-09-12T00:00:00+00:00",
+      "close": 25840.1,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-13T00:00:00+00:00",
+      "close": 26222.0,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-14T00:00:00+00:00",
+      "close": 26522.73,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-15T00:00:00+00:00",
+      "close": 26600.0,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-16T00:00:00+00:00",
+      "close": 26559.67,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-17T00:00:00+00:00",
+      "close": 26527.51,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-18T00:00:00+00:00",
+      "close": 26762.51,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-19T00:00:00+00:00",
+      "close": 27210.26,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-20T00:00:00+00:00",
+      "close": 27125.0,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-21T00:00:00+00:00",
+      "close": 26568.08,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-22T00:00:00+00:00",
+      "close": 26580.14,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-23T00:00:00+00:00",
+      "close": 26575.96,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-24T00:00:00+00:00",
+      "close": 26248.38,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-25T00:00:00+00:00",
+      "close": 26304.81,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-26T00:00:00+00:00",
+      "close": 26221.67,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-27T00:00:00+00:00",
+      "close": 26372.99,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-28T00:00:00+00:00",
+      "close": 27021.39,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-29T00:00:00+00:00",
+      "close": 26906.96,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-09-30T00:00:00+00:00",
+      "close": 26962.56,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-01T00:00:00+00:00",
+      "close": 27992.57,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-02T00:00:00+00:00",
+      "close": 27494.51,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-03T00:00:00+00:00",
+      "close": 27426.46,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-04T00:00:00+00:00",
+      "close": 27778.57,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-05T00:00:00+00:00",
+      "close": 27410.39,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-06T00:00:00+00:00",
+      "close": 27931.09,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-07T00:00:00+00:00",
+      "close": 27956.67,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-08T00:00:00+00:00",
+      "close": 27917.05,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-09T00:00:00+00:00",
+      "close": 27590.12,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-10T00:00:00+00:00",
+      "close": 27390.12,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-11T00:00:00+00:00",
+      "close": 26875.52,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-12T00:00:00+00:00",
+      "close": 26759.63,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-13T00:00:00+00:00",
+      "close": 26862.0,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-14T00:00:00+00:00",
+      "close": 26852.48,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-15T00:00:00+00:00",
+      "close": 27154.15,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-16T00:00:00+00:00",
+      "close": 28500.78,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-17T00:00:00+00:00",
+      "close": 28395.91,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-18T00:00:00+00:00",
+      "close": 28320.0,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-19T00:00:00+00:00",
+      "close": 28713.71,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-20T00:00:00+00:00",
+      "close": 29669.04,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-21T00:00:00+00:00",
+      "close": 29909.8,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-22T00:00:00+00:00",
+      "close": 29992.46,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-23T00:00:00+00:00",
+      "close": 33069.99,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-24T00:00:00+00:00",
+      "close": 33922.73,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-25T00:00:00+00:00",
+      "close": 34496.05,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-26T00:00:00+00:00",
+      "close": 34151.66,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-27T00:00:00+00:00",
+      "close": 33892.02,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-28T00:00:00+00:00",
+      "close": 34081.0,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-29T00:00:00+00:00",
+      "close": 34525.89,
+      "position": 0.0,
+      "equity": 1.1085252977017253
+    },
+    {
+      "timestamp": "2023-10-30T00:00:00+00:00",
+      "close": 34474.73,
+      "position": 1.0,
+      "equity": 1.1068625097551728
+    },
+    {
+      "timestamp": "2023-10-31T00:00:00+00:00",
+      "close": 34639.77,
+      "position": 1.0,
+      "equity": 1.112161364557226
+    },
+    {
+      "timestamp": "2023-11-01T00:00:00+00:00",
+      "close": 35421.43,
+      "position": 1.0,
+      "equity": 1.1372577220740283
+    },
+    {
+      "timestamp": "2023-11-02T00:00:00+00:00",
+      "close": 34941.59,
+      "position": 1.0,
+      "equity": 1.1218517448065943
+    },
+    {
+      "timestamp": "2023-11-03T00:00:00+00:00",
+      "close": 34716.78,
+      "position": 1.0,
+      "equity": 1.1146338852086204
+    },
+    {
+      "timestamp": "2023-11-04T00:00:00+00:00",
+      "close": 35062.07,
+      "position": 1.0,
+      "equity": 1.125719934497284
+    },
+    {
+      "timestamp": "2023-11-05T00:00:00+00:00",
+      "close": 35011.88,
+      "position": 1.0,
+      "equity": 1.1241085098577113
+    },
+    {
+      "timestamp": "2023-11-06T00:00:00+00:00",
+      "close": 35046.09,
+      "position": 1.0,
+      "equity": 1.125206872816862
+    },
+    {
+      "timestamp": "2023-11-07T00:00:00+00:00",
+      "close": 35399.12,
+      "position": 1.0,
+      "equity": 1.1365414263237024
+    },
+    {
+      "timestamp": "2023-11-08T00:00:00+00:00",
+      "close": 35624.72,
+      "position": 1.0,
+      "equity": 1.1437846500473041
+    },
+    {
+      "timestamp": "2023-11-09T00:00:00+00:00",
+      "close": 36701.09,
+      "position": 1.0,
+      "equity": 1.1783431106828237
+    },
+    {
+      "timestamp": "2023-11-10T00:00:00+00:00",
+      "close": 37301.63,
+      "position": 1.0,
+      "equity": 1.1976243410683372
+    },
+    {
+      "timestamp": "2023-11-11T00:00:00+00:00",
+      "close": 37130.0,
+      "position": 1.0,
+      "equity": 1.192113904509464
+    },
+    {
+      "timestamp": "2023-11-12T00:00:00+00:00",
+      "close": 37064.13,
+      "position": 1.0,
+      "equity": 1.1899990501359103
+    },
+    {
+      "timestamp": "2023-11-13T00:00:00+00:00",
+      "close": 36462.93,
+      "position": 1.0,
+      "equity": 1.1706966294682268
+    },
+    {
+      "timestamp": "2023-11-14T00:00:00+00:00",
+      "close": 35551.19,
+      "position": 1.0,
+      "equity": 1.1414238599746245
+    },
+    {
+      "timestamp": "2023-11-15T00:00:00+00:00",
+      "close": 37858.2,
+      "position": 1.0,
+      "equity": 1.215493849170487
+    },
+    {
+      "timestamp": "2023-11-16T00:00:00+00:00",
+      "close": 36163.51,
+      "position": 1.0,
+      "equity": 1.1610833047903864
+    },
+    {
+      "timestamp": "2023-11-17T00:00:00+00:00",
+      "close": 36613.92,
+      "position": 1.0,
+      "equity": 1.1755443881119618
+    },
+    {
+      "timestamp": "2023-11-18T00:00:00+00:00",
+      "close": 36568.1,
+      "position": 1.0,
+      "equity": 1.1740732688255457
+    },
+    {
+      "timestamp": "2023-11-19T00:00:00+00:00",
+      "close": 37359.86,
+      "position": 1.0,
+      "equity": 1.199493901872527
+    },
+    {
+      "timestamp": "2023-11-20T00:00:00+00:00",
+      "close": 37448.78,
+      "position": 1.0,
+      "equity": 1.2023488107976275
+    },
+    {
+      "timestamp": "2023-11-21T00:00:00+00:00",
+      "close": 35741.65,
+      "position": 1.0,
+      "equity": 1.147538861705108
+    },
+    {
+      "timestamp": "2023-11-22T00:00:00+00:00",
+      "close": 37408.34,
+      "position": 1.0,
+      "equity": 1.2010504244173859
+    },
+    {
+      "timestamp": "2023-11-23T00:00:00+00:00",
+      "close": 37294.28,
+      "position": 1.0,
+      "equity": 1.197388358380533
+    },
+    {
+      "timestamp": "2023-11-24T00:00:00+00:00",
+      "close": 37713.57,
+      "position": 1.0,
+      "equity": 1.2108502877912997
+    },
+    {
+      "timestamp": "2023-11-25T00:00:00+00:00",
+      "close": 37780.67,
+      "position": 1.0,
+      "equity": 1.2130046331452609
+    },
+    {
+      "timestamp": "2023-11-26T00:00:00+00:00",
+      "close": 37447.43,
+      "position": 1.0,
+      "equity": 1.2023054670386426
+    },
+    {
+      "timestamp": "2023-11-27T00:00:00+00:00",
+      "close": 37242.7,
+      "position": 1.0,
+      "equity": 1.1957323057224503
+    },
+    {
+      "timestamp": "2023-11-28T00:00:00+00:00",
+      "close": 37818.87,
+      "position": 1.0,
+      "equity": 1.2142311009920765
+    },
+    {
+      "timestamp": "2023-11-29T00:00:00+00:00",
+      "close": 37854.64,
+      "position": 1.0,
+      "equity": 1.21537955007272
+    },
+    {
+      "timestamp": "2023-11-30T00:00:00+00:00",
+      "close": 37723.96,
+      "position": 1.0,
+      "equity": 1.2111838742030379
+    },
+    {
+      "timestamp": "2023-12-01T00:00:00+00:00",
+      "close": 38682.52,
+      "position": 1.0,
+      "equity": 1.2419598694711926
+    },
+    {
+      "timestamp": "2023-12-02T00:00:00+00:00",
+      "close": 39450.35,
+      "position": 1.0,
+      "equity": 1.2666121942570667
+    },
+    {
+      "timestamp": "2023-12-03T00:00:00+00:00",
+      "close": 39972.26,
+      "position": 1.0,
+      "equity": 1.2833688914804047
+    },
+    {
+      "timestamp": "2023-12-04T00:00:00+00:00",
+      "close": 41991.1,
+      "position": 1.0,
+      "equity": 1.3481867539899623
+    },
+    {
+      "timestamp": "2023-12-05T00:00:00+00:00",
+      "close": 44073.32,
+      "position": 1.0,
+      "equity": 1.4150395257176136
+    },
+    {
+      "timestamp": "2023-12-06T00:00:00+00:00",
+      "close": 43762.69,
+      "position": 1.0,
+      "equity": 1.4050662873077624
+    },
+    {
+      "timestamp": "2023-12-07T00:00:00+00:00",
+      "close": 43273.14,
+      "position": 1.0,
+      "equity": 1.3893485560405228
+    },
+    {
+      "timestamp": "2023-12-08T00:00:00+00:00",
+      "close": 44170.99,
+      "position": 1.0,
+      "equity": 1.4181753664139085
+    },
+    {
+      "timestamp": "2023-12-09T00:00:00+00:00",
+      "close": 43713.6,
+      "position": 1.0,
+      "equity": 1.4034901798051398
+    },
+    {
+      "timestamp": "2023-12-10T00:00:00+00:00",
+      "close": 43789.51,
+      "position": 1.0,
+      "equity": 1.4059273833195842
+    },
+    {
+      "timestamp": "2023-12-11T00:00:00+00:00",
+      "close": 41253.4,
+      "position": 1.0,
+      "equity": 1.324501797691642
+    },
+    {
+      "timestamp": "2023-12-12T00:00:00+00:00",
+      "close": 41492.39,
+      "position": 1.0,
+      "equity": 1.3321749272913919
+    },
+    {
+      "timestamp": "2023-12-13T00:00:00+00:00",
+      "close": 42869.03,
+      "position": 1.0,
+      "equity": 1.3763740031196685
+    },
+    {
+      "timestamp": "2023-12-14T00:00:00+00:00",
+      "close": 43022.26,
+      "position": 1.0,
+      "equity": 1.3812936802968294
+    },
+    {
+      "timestamp": "2023-12-15T00:00:00+00:00",
+      "close": 41940.3,
+      "position": 1.0,
+      "equity": 1.3465557443926264
+    },
+    {
+      "timestamp": "2023-12-16T00:00:00+00:00",
+      "close": 42278.03,
+      "position": 1.0,
+      "equity": 1.3573990686309776
+    },
+    {
+      "timestamp": "2023-12-17T00:00:00+00:00",
+      "close": 41374.65,
+      "position": 1.0,
+      "equity": 1.3283947093781967
+    },
+    {
+      "timestamp": "2023-12-18T00:00:00+00:00",
+      "close": 42657.8,
+      "position": 1.0,
+      "equity": 1.3695921496305887
+    },
+    {
+      "timestamp": "2023-12-19T00:00:00+00:00",
+      "close": 42275.99,
+      "position": 1.0,
+      "equity": 1.357333571395179
+    },
+    {
+      "timestamp": "2023-12-20T00:00:00+00:00",
+      "close": 43668.93,
+      "position": 1.0,
+      "equity": 1.4020559829800812
+    },
+    {
+      "timestamp": "2023-12-21T00:00:00+00:00",
+      "close": 43861.8,
+      "position": 1.0,
+      "equity": 1.4082483613469743
+    },
+    {
+      "timestamp": "2023-12-22T00:00:00+00:00",
+      "close": 43969.04,
+      "position": 1.0,
+      "equity": 1.4116914611347362
+    },
+    {
+      "timestamp": "2023-12-23T00:00:00+00:00",
+      "close": 43702.16,
+      "position": 1.0,
+      "equity": 1.4031228815808585
+    },
+    {
+      "timestamp": "2023-12-24T00:00:00+00:00",
+      "close": 42991.5,
+      "position": 1.0,
+      "equity": 1.3803060847217499
+    },
+    {
+      "timestamp": "2023-12-25T00:00:00+00:00",
+      "close": 43576.13,
+      "position": 1.0,
+      "equity": 1.399076500881011
+    },
+    {
+      "timestamp": "2023-12-26T00:00:00+00:00",
+      "close": 42508.93,
+      "position": 1.0,
+      "equity": 1.3648124567417033
+    },
+    {
+      "timestamp": "2023-12-27T00:00:00+00:00",
+      "close": 43428.85,
+      "position": 1.0,
+      "equity": 1.3943478573082624
+    },
+    {
+      "timestamp": "2023-12-28T00:00:00+00:00",
+      "close": 42563.76,
+      "position": 1.0,
+      "equity": 1.3665728554862293
+    },
+    {
+      "timestamp": "2023-12-29T00:00:00+00:00",
+      "close": 42066.95,
+      "position": 1.0,
+      "equity": 1.3506220311151182
+    },
+    {
+      "timestamp": "2023-12-30T00:00:00+00:00",
+      "close": 42140.28,
+      "position": 1.0,
+      "equity": 1.3529763998901703
+    },
+    {
+      "timestamp": "2023-12-31T00:00:00+00:00",
+      "close": 42283.58,
+      "position": 1.0,
+      "equity": 1.3575772596401354
+    },
+    {
+      "timestamp": "2024-01-01T00:00:00+00:00",
+      "close": 44179.55,
+      "position": 1.0,
+      "equity": 1.4184501979523576
+    },
+    {
+      "timestamp": "2024-01-02T00:00:00+00:00",
+      "close": 44946.91,
+      "position": 1.0,
+      "equity": 1.4430874326888075
+    },
+    {
+      "timestamp": "2024-01-03T00:00:00+00:00",
+      "close": 42845.23,
+      "position": 1.0,
+      "equity": 1.375609868702019
+    },
+    {
+      "timestamp": "2024-01-04T00:00:00+00:00",
+      "close": 44151.1,
+      "position": 1.0,
+      "equity": 1.417536768364873
+    },
+    {
+      "timestamp": "2024-01-05T00:00:00+00:00",
+      "close": 44145.11,
+      "position": 1.0,
+      "equity": 1.4173444505009352
+    },
+    {
+      "timestamp": "2024-01-06T00:00:00+00:00",
+      "close": 43968.32,
+      "position": 1.0,
+      "equity": 1.4116683444632776
+    },
+    {
+      "timestamp": "2024-01-07T00:00:00+00:00",
+      "close": 43929.02,
+      "position": 1.0,
+      "equity": 1.4104065594795117
+    },
+    {
+      "timestamp": "2024-01-08T00:00:00+00:00",
+      "close": 46951.04,
+      "position": 1.0,
+      "equity": 1.5074330087578764
+    },
+    {
+      "timestamp": "2024-01-09T00:00:00+00:00",
+      "close": 46110.0,
+      "position": 1.0,
+      "equity": 1.480430167975527
+    },
+    {
+      "timestamp": "2024-01-10T00:00:00+00:00",
+      "close": 46653.99,
+      "position": 1.0,
+      "equity": 1.4978957764569194
+    },
+    {
+      "timestamp": "2024-01-11T00:00:00+00:00",
+      "close": 46339.16,
+      "position": 1.0,
+      "equity": 1.487787690796895
+    },
+    {
+      "timestamp": "2024-01-12T00:00:00+00:00",
+      "close": 42782.73,
+      "position": 1.0,
+      "equity": 1.3736032131934857
+    },
+    {
+      "timestamp": "2024-01-13T00:00:00+00:00",
+      "close": 42847.99,
+      "position": 1.0,
+      "equity": 1.3756984826092757
+    },
+    {
+      "timestamp": "2024-01-14T00:00:00+00:00",
+      "close": 41732.35,
+      "position": 1.0,
+      "equity": 1.3398792001846342
+    },
+    {
+      "timestamp": "2024-01-15T00:00:00+00:00",
+      "close": 42511.1,
+      "position": 1.0,
+      "equity": 1.3648821278209593
+    },
+    {
+      "timestamp": "2024-01-16T00:00:00+00:00",
+      "close": 43137.95,
+      "position": 1.0,
+      "equity": 1.3850080799093447
+    },
+    {
+      "timestamp": "2024-01-17T00:00:00+00:00",
+      "close": 42776.1,
+      "position": 1.0,
+      "equity": 1.3733903471771405
+    },
+    {
+      "timestamp": "2024-01-18T00:00:00+00:00",
+      "close": 41327.5,
+      "position": 1.0,
+      "equity": 1.3268808884625591
+    },
+    {
+      "timestamp": "2024-01-19T00:00:00+00:00",
+      "close": 41659.03,
+      "position": 1.0,
+      "equity": 1.337525152474464
+    },
+    {
+      "timestamp": "2024-01-20T00:00:00+00:00",
+      "close": 41696.04,
+      "position": 1.0,
+      "equity": 1.3387134136003973
+    },
+    {
+      "timestamp": "2024-01-21T00:00:00+00:00",
+      "close": 41580.33,
+      "position": 1.0,
+      "equity": 1.334998371858119
+    },
+    {
+      "timestamp": "2024-01-22T00:00:00+00:00",
+      "close": 39568.02,
+      "position": 1.0,
+      "equity": 1.2703901647160927
+    },
+    {
+      "timestamp": "2024-01-23T00:00:00+00:00",
+      "close": 39897.6,
+      "position": 1.0,
+      "equity": 1.2809718210761312
+    },
+    {
+      "timestamp": "2024-01-24T00:00:00+00:00",
+      "close": 40084.88,
+      "position": 1.0,
+      "equity": 1.2869847241743408
+    },
+    {
+      "timestamp": "2024-01-25T00:00:00+00:00",
+      "close": 39961.09,
+      "position": 1.0,
+      "equity": 1.2830102620079196
+    },
+    {
+      "timestamp": "2024-01-26T00:00:00+00:00",
+      "close": 41823.51,
+      "position": 1.0,
+      "equity": 1.3428060276431613
+    },
+    {
+      "timestamp": "2024-01-27T00:00:00+00:00",
+      "close": 42120.63,
+      "position": 1.0,
+      "equity": 1.3523455073982877
+    },
+    {
+      "timestamp": "2024-01-28T00:00:00+00:00",
+      "close": 42031.06,
+      "position": 1.0,
+      "equity": 1.3494697292558986
+    },
+    {
+      "timestamp": "2024-01-29T00:00:00+00:00",
+      "close": 43302.7,
+      "position": 1.0,
+      "equity": 1.390297623829839
+    },
+    {
+      "timestamp": "2024-01-30T00:00:00+00:00",
+      "close": 42941.1,
+      "position": 1.0,
+      "equity": 1.3786879177196687
+    },
+    {
+      "timestamp": "2024-01-31T00:00:00+00:00",
+      "close": 42580.0,
+      "position": 1.0,
+      "equity": 1.3670942648535669
+    },
+    {
+      "timestamp": "2024-02-01T00:00:00+00:00",
+      "close": 43082.94,
+      "position": 1.0,
+      "equity": 1.3832419019969546
+    },
+    {
+      "timestamp": "2024-02-02T00:00:00+00:00",
+      "close": 43200.0,
+      "position": 1.0,
+      "equity": 1.3870002874982172
+    },
+    {
+      "timestamp": "2024-02-03T00:00:00+00:00",
+      "close": 43011.09,
+      "position": 1.0,
+      "equity": 1.3809350508243448
+    },
+    {
+      "timestamp": "2024-02-04T00:00:00+00:00",
+      "close": 42582.88,
+      "position": 1.0,
+      "equity": 1.3671867315394
+    },
+    {
+      "timestamp": "2024-02-05T00:00:00+00:00",
+      "close": 42708.7,
+      "position": 1.0,
+      "equity": 1.3712263698767384
+    },
+    {
+      "timestamp": "2024-02-06T00:00:00+00:00",
+      "close": 43098.95,
+      "position": 1.0,
+      "equity": 1.3837559268720203
+    },
+    {
+      "timestamp": "2024-02-07T00:00:00+00:00",
+      "close": 44349.6,
+      "position": 1.0,
+      "equity": 1.4239099062599752
+    },
+    {
+      "timestamp": "2024-02-08T00:00:00+00:00",
+      "close": 45288.65,
+      "position": 1.0,
+      "equity": 1.4540595039445863
+    },
+    {
+      "timestamp": "2024-02-09T00:00:00+00:00",
+      "close": 47132.77,
+      "position": 1.0,
+      "equity": 1.513267720846929
+    },
+    {
+      "timestamp": "2024-02-10T00:00:00+00:00",
+      "close": 47751.09,
+      "position": 1.0,
+      "equity": 1.5331198045915098
+    },
+    {
+      "timestamp": "2024-02-11T00:00:00+00:00",
+      "close": 48299.99,
+      "position": 1.0,
+      "equity": 1.5507430559296527
+    },
+    {
+      "timestamp": "2024-02-12T00:00:00+00:00",
+      "close": 49917.27,
+      "position": 1.0,
+      "equity": 1.6026682370631045
+    },
+    {
+      "timestamp": "2024-02-13T00:00:00+00:00",
+      "close": 49699.59,
+      "position": 1.0,
+      "equity": 1.595679296725544
+    },
+    {
+      "timestamp": "2024-02-14T00:00:00+00:00",
+      "close": 51795.17,
+      "position": 1.0,
+      "equity": 1.6629610111346995
+    },
+    {
+      "timestamp": "2024-02-15T00:00:00+00:00",
+      "close": 51880.0,
+      "position": 1.0,
+      "equity": 1.6656846045233218
+    },
+    {
+      "timestamp": "2024-02-16T00:00:00+00:00",
+      "close": 52124.11,
+      "position": 1.0,
+      "equity": 1.673522119342331
+    },
+    {
+      "timestamp": "2024-02-17T00:00:00+00:00",
+      "close": 51642.64,
+      "position": 1.0,
+      "equity": 1.6580638084992347
+    },
+    {
+      "timestamp": "2024-02-18T00:00:00+00:00",
+      "close": 52137.67,
+      "position": 1.0,
+      "equity": 1.6739574833214625
+    },
+    {
+      "timestamp": "2024-02-19T00:00:00+00:00",
+      "close": 51774.73,
+      "position": 1.0,
+      "equity": 1.6623047545171894
+    },
+    {
+      "timestamp": "2024-02-20T00:00:00+00:00",
+      "close": 52258.82,
+      "position": 1.0,
+      "equity": 1.6778471843592033
+    },
+    {
+      "timestamp": "2024-02-21T00:00:00+00:00",
+      "close": 51849.39,
+      "position": 1.0,
+      "equity": 1.6647018249214627
+    },
+    {
+      "timestamp": "2024-02-22T00:00:00+00:00",
+      "close": 51288.42,
+      "position": 1.0,
+      "equity": 1.6466910482715118
+    },
+    {
+      "timestamp": "2024-02-23T00:00:00+00:00",
+      "close": 50744.15,
+      "position": 1.0,
+      "equity": 1.6292164499734412
+    },
+    {
+      "timestamp": "2024-02-24T00:00:00+00:00",
+      "close": 51568.22,
+      "position": 1.0,
+      "equity": 1.6556744436521138
+    },
+    {
+      "timestamp": "2024-02-25T00:00:00+00:00",
+      "close": 51728.85,
+      "position": 1.0,
+      "equity": 1.6608317088414848
+    },
+    {
+      "timestamp": "2024-02-26T00:00:00+00:00",
+      "close": 54476.47,
+      "position": 1.0,
+      "equity": 1.7490481377751852
+    },
+    {
+      "timestamp": "2024-02-27T00:00:00+00:00",
+      "close": 57037.34,
+      "position": 1.0,
+      "equity": 1.8312686800493878
+    },
+    {
+      "timestamp": "2024-02-28T00:00:00+00:00",
+      "close": 62432.1,
+      "position": 1.0,
+      "equity": 2.0044754779888296
+    },
+    {
+      "timestamp": "2024-02-29T00:00:00+00:00",
+      "close": 61130.98,
+      "position": 1.0,
+      "equity": 1.9627010841446242
+    },
+    {
+      "timestamp": "2024-03-01T00:00:00+00:00",
+      "close": 62387.9,
+      "position": 1.0,
+      "equity": 2.0030563712131952
+    },
+    {
+      "timestamp": "2024-03-02T00:00:00+00:00",
+      "close": 61987.28,
+      "position": 1.0,
+      "equity": 1.9901938699359374
+    },
+    {
+      "timestamp": "2024-03-03T00:00:00+00:00",
+      "close": 63113.97,
+      "position": 1.0,
+      "equity": 2.0263679290544876
+    },
+    {
+      "timestamp": "2024-03-04T00:00:00+00:00",
+      "close": 68245.71,
+      "position": 1.0,
+      "equity": 2.191130078484259
+    },
+    {
+      "timestamp": "2024-03-05T00:00:00+00:00",
+      "close": 63724.01,
+      "position": 1.0,
+      "equity": 2.045954171077298
+    },
+    {
+      "timestamp": "2024-03-06T00:00:00+00:00",
+      "close": 66074.04,
+      "position": 1.0,
+      "equity": 2.121405381392794
+    },
+    {
+      "timestamp": "2024-03-07T00:00:00+00:00",
+      "close": 66823.17,
+      "position": 1.0,
+      "equity": 2.145457314850515
+    },
+    {
+      "timestamp": "2024-03-08T00:00:00+00:00",
+      "close": 68124.19,
+      "position": 1.0,
+      "equity": 2.187228498045907
+    },
+    {
+      "timestamp": "2024-03-09T00:00:00+00:00",
+      "close": 68313.27,
+      "position": 1.0,
+      "equity": 2.1932991928227623
+    },
+    {
+      "timestamp": "2024-03-10T00:00:00+00:00",
+      "close": 68955.88,
+      "position": 1.0,
+      "equity": 2.2139311431641797
+    },
+    {
+      "timestamp": "2024-03-11T00:00:00+00:00",
+      "close": 72078.1,
+      "position": 1.0,
+      "equity": 2.314174662553825
+    },
+    {
+      "timestamp": "2024-03-12T00:00:00+00:00",
+      "close": 71452.01,
+      "position": 1.0,
+      "equity": 2.294073111396423
+    },
+    {
+      "timestamp": "2024-03-13T00:00:00+00:00",
+      "close": 73072.41,
+      "position": 1.0,
+      "equity": 2.3460984647728607
+    },
+    {
+      "timestamp": "2024-03-14T00:00:00+00:00",
+      "close": 71388.94,
+      "position": 1.0,
+      "equity": 2.2920481551896517
+    },
+    {
+      "timestamp": "2024-03-15T00:00:00+00:00",
+      "close": 69499.85,
+      "position": 1.0,
+      "equity": 2.231396109515809
+    },
+    {
+      "timestamp": "2024-03-16T00:00:00+00:00",
+      "close": 65300.63,
+      "position": 1.0,
+      "equity": 2.096573902403118
+    },
+    {
+      "timestamp": "2024-03-17T00:00:00+00:00",
+      "close": 68393.48,
+      "position": 1.0,
+      "equity": 2.195874454236193
+    },
+    {
+      "timestamp": "2024-03-18T00:00:00+00:00",
+      "close": 67609.99,
+      "position": 1.0,
+      "equity": 2.1707193418461013
+    },
+    {
+      "timestamp": "2024-03-19T00:00:00+00:00",
+      "close": 61937.4,
+      "position": 1.0,
+      "equity": 1.9885923983076865
+    },
+    {
+      "timestamp": "2024-03-20T00:00:00+00:00",
+      "close": 67840.51,
+      "position": 1.0,
+      "equity": 2.1781205294913346
+    },
+    {
+      "timestamp": "2024-03-21T00:00:00+00:00",
+      "close": 65501.27,
+      "position": 1.0,
+      "equity": 2.1030157481828318
+    },
+    {
+      "timestamp": "2024-03-22T00:00:00+00:00",
+      "close": 63796.64,
+      "position": 1.0,
+      "equity": 2.048286065310654
+    },
+    {
+      "timestamp": "2024-03-23T00:00:00+00:00",
+      "close": 63990.01,
+      "position": 1.0,
+      "equity": 2.0544944969216155
+    },
+    {
+      "timestamp": "2024-03-24T00:00:00+00:00",
+      "close": 67209.99,
+      "position": 1.0,
+      "equity": 2.157876746591488
+    },
+    {
+      "timestamp": "2024-03-25T00:00:00+00:00",
+      "close": 69880.01,
+      "position": 1.0,
+      "equity": 2.243601712045793
+    },
+    {
+      "timestamp": "2024-03-26T00:00:00+00:00",
+      "close": 69988.0,
+      "position": 1.0,
+      "equity": 2.2470688916996573
+    },
+    {
+      "timestamp": "2024-03-27T00:00:00+00:00",
+      "close": 69469.99,
+      "position": 1.0,
+      "equity": 2.230437409780052
+    },
+    {
+      "timestamp": "2024-03-28T00:00:00+00:00",
+      "close": 70780.6,
+      "position": 1.0,
+      "equity": 2.272516494196673
+    },
+    {
+      "timestamp": "2024-03-29T00:00:00+00:00",
+      "close": 69850.54,
+      "position": 1.0,
+      "equity": 2.242655533840409
+    },
+    {
+      "timestamp": "2024-03-30T00:00:00+00:00",
+      "close": 69582.18,
+      "position": 1.0,
+      "equity": 2.234039436684089
+    },
+    {
+      "timestamp": "2024-03-31T00:00:00+00:00",
+      "close": 71280.01,
+      "position": 1.0,
+      "equity": 2.2885507954369384
+    },
+    {
+      "timestamp": "2024-04-01T00:00:00+00:00",
+      "close": 69649.8,
+      "position": 1.0,
+      "equity": 2.2362104774118814
+    },
+    {
+      "timestamp": "2024-04-02T00:00:00+00:00",
+      "close": 65463.99,
+      "position": 1.0,
+      "equity": 2.101818818305101
+    },
+    {
+      "timestamp": "2024-04-03T00:00:00+00:00",
+      "close": 65963.28,
+      "position": 1.0,
+      "equity": 2.117849266766791
+    },
+    {
+      "timestamp": "2024-04-04T00:00:00+00:00",
+      "close": 68487.79,
+      "position": 1.0,
+      "equity": 2.1989024171323495
+    },
+    {
+      "timestamp": "2024-04-05T00:00:00+00:00",
+      "close": 67820.62,
+      "position": 1.0,
+      "equity": 2.177481931442299
+    },
+    {
+      "timestamp": "2024-04-06T00:00:00+00:00",
+      "close": 68896.0,
+      "position": 1.0,
+      "equity": 2.2120086066545634
+    },
+    {
+      "timestamp": "2024-04-07T00:00:00+00:00",
+      "close": 69360.39,
+      "position": 1.0,
+      "equity": 2.226918538680288
+    },
+    {
+      "timestamp": "2024-04-08T00:00:00+00:00",
+      "close": 71620.0,
+      "position": 1.0,
+      "equity": 2.2994666803384787
+    },
+    {
+      "timestamp": "2024-04-09T00:00:00+00:00",
+      "close": 69146.0,
+      "position": 1.0,
+      "equity": 2.2200352286886966
+    },
+    {
+      "timestamp": "2024-04-10T00:00:00+00:00",
+      "close": 70631.08,
+      "position": 1.0,
+      "equity": 2.2677159320904985
+    },
+    {
+      "timestamp": "2024-04-11T00:00:00+00:00",
+      "close": 70006.23,
+      "position": 1.0,
+      "equity": 2.247654192978386
+    },
+    {
+      "timestamp": "2024-04-12T00:00:00+00:00",
+      "close": 67116.52,
+      "position": 1.0,
+      "equity": 2.154875753145366
+    },
+    {
+      "timestamp": "2024-04-13T00:00:00+00:00",
+      "close": 63924.51,
+      "position": 1.0,
+      "equity": 2.052391521948672
+    },
+    {
+      "timestamp": "2024-04-14T00:00:00+00:00",
+      "close": 65661.84,
+      "position": 1.0,
+      "equity": 2.108171086982914
+    },
+    {
+      "timestamp": "2024-04-15T00:00:00+00:00",
+      "close": 63419.99,
+      "position": 1.0,
+      "equity": 2.0361931565540283
+    },
+    {
+      "timestamp": "2024-04-16T00:00:00+00:00",
+      "close": 63793.39,
+      "position": 1.0,
+      "equity": 2.0481817192242096
+    },
+    {
+      "timestamp": "2024-04-17T00:00:00+00:00",
+      "close": 61277.37,
+      "position": 1.0,
+      "equity": 1.9674011529429305
+    },
+    {
+      "timestamp": "2024-04-18T00:00:00+00:00",
+      "close": 63470.08,
+      "position": 1.0,
+      "equity": 2.0378013705447873
+    },
+    {
+      "timestamp": "2024-04-19T00:00:00+00:00",
+      "close": 63818.01,
+      "position": 1.0,
+      "equity": 2.048972180962131
+    },
+    {
+      "timestamp": "2024-04-20T00:00:00+00:00",
+      "close": 64940.59,
+      "position": 1.0,
+      "equity": 2.08501428241444
+    },
+    {
+      "timestamp": "2024-04-21T00:00:00+00:00",
+      "close": 64941.15,
+      "position": 1.0,
+      "equity": 2.0850322620477963
+    },
+    {
+      "timestamp": "2024-04-22T00:00:00+00:00",
+      "close": 66819.32,
+      "position": 1.0,
+      "equity": 2.1453337048711885
+    },
+    {
+      "timestamp": "2024-04-23T00:00:00+00:00",
+      "close": 66414.0,
+      "position": 1.0,
+      "equity": 2.1323203030996885
+    },
+    {
+      "timestamp": "2024-04-24T00:00:00+00:00",
+      "close": 64289.59,
+      "position": 1.0,
+      "equity": 2.0641129586375566
+    },
+    {
+      "timestamp": "2024-04-25T00:00:00+00:00",
+      "close": 64498.34,
+      "position": 1.0,
+      "equity": 2.070815188036058
+    },
+    {
+      "timestamp": "2024-04-26T00:00:00+00:00",
+      "close": 63770.01,
+      "position": 1.0,
+      "equity": 2.0474310695315774
+    },
+    {
+      "timestamp": "2024-04-27T00:00:00+00:00",
+      "close": 63461.98,
+      "position": 1.0,
+      "equity": 2.0375413079908813
+    },
+    {
+      "timestamp": "2024-04-28T00:00:00+00:00",
+      "close": 63118.62,
+      "position": 1.0,
+      "equity": 2.0265172242243215
+    },
+    {
+      "timestamp": "2024-04-29T00:00:00+00:00",
+      "close": 63866.0,
+      "position": 1.0,
+      "equity": 2.0505129713278034
+    },
+    {
+      "timestamp": "2024-04-30T00:00:00+00:00",
+      "close": 60672.0,
+      "position": 1.0,
+      "equity": 1.9479648482197178
+    },
+    {
+      "timestamp": "2024-05-01T00:00:00+00:00",
+      "close": 58364.97,
+      "position": 1.0,
+      "equity": 1.8738942168940926
+    },
+    {
+      "timestamp": "2024-05-02T00:00:00+00:00",
+      "close": 59060.61,
+      "position": 1.0,
+      "equity": 1.8962287743013904
+    },
+    {
+      "timestamp": "2024-05-03T00:00:00+00:00",
+      "close": 62882.01,
+      "position": 1.0,
+      "equity": 2.018920508066337
+    },
+    {
+      "timestamp": "2024-05-04T00:00:00+00:00",
+      "close": 63892.04,
+      "position": 1.0,
+      "equity": 2.0513490242788794
+    },
+    {
+      "timestamp": "2024-05-05T00:00:00+00:00",
+      "close": 64012.0,
+      "position": 1.0,
+      "equity": 2.055200518595738
+    },
+    {
+      "timestamp": "2024-05-06T00:00:00+00:00",
+      "close": 63165.19,
+      "position": 1.0,
+      "equity": 2.0280124233768406
+    },
+    {
+      "timestamp": "2024-05-07T00:00:00+00:00",
+      "close": 62312.08,
+      "position": 1.0,
+      "equity": 2.0006220572826834
+    },
+    {
+      "timestamp": "2024-05-08T00:00:00+00:00",
+      "close": 61193.03,
+      "position": 1.0,
+      "equity": 1.964693291733496
+    },
+    {
+      "timestamp": "2024-05-09T00:00:00+00:00",
+      "close": 63074.01,
+      "position": 1.0,
+      "equity": 2.025084953788552
+    },
+    {
+      "timestamp": "2024-05-10T00:00:00+00:00",
+      "close": 60799.99,
+      "position": 1.0,
+      "equity": 1.9520741576363134
+    },
+    {
+      "timestamp": "2024-05-11T00:00:00+00:00",
+      "close": 60825.99,
+      "position": 1.0,
+      "equity": 1.9529089263278632
+    },
+    {
+      "timestamp": "2024-05-12T00:00:00+00:00",
+      "close": 61483.99,
+      "position": 1.0,
+      "equity": 1.974034995521702
+    },
+    {
+      "timestamp": "2024-05-13T00:00:00+00:00",
+      "close": 62940.08,
+      "position": 1.0,
+      "equity": 2.0207849318324262
+    },
+    {
+      "timestamp": "2024-05-14T00:00:00+00:00",
+      "close": 61577.49,
+      "position": 1.0,
+      "equity": 1.9770369521624678
+    },
+    {
+      "timestamp": "2024-05-15T00:00:00+00:00",
+      "close": 66206.5,
+      "position": 1.0,
+      "equity": 2.1256582068113596
+    },
+    {
+      "timestamp": "2024-05-16T00:00:00+00:00",
+      "close": 65235.21,
+      "position": 1.0,
+      "equity": 2.094473495949227
+    },
+    {
+      "timestamp": "2024-05-17T00:00:00+00:00",
+      "close": 67024.0,
+      "position": 1.0,
+      "equity": 2.1519052608629754
+    },
+    {
+      "timestamp": "2024-05-18T00:00:00+00:00",
+      "close": 66915.2,
+      "position": 1.0,
+      "equity": 2.1484120749537206
+    },
+    {
+      "timestamp": "2024-05-19T00:00:00+00:00",
+      "close": 66274.01,
+      "position": 1.0,
+      "equity": 2.127825715825457
+    },
+    {
+      "timestamp": "2024-05-20T00:00:00+00:00",
+      "close": 71446.62,
+      "position": 1.0,
+      "equity": 2.293900057425368
+    },
+    {
+      "timestamp": "2024-05-21T00:00:00+00:00",
+      "close": 70148.34,
+      "position": 1.0,
+      "equity": 2.25221684600747
+    },
+    {
+      "timestamp": "2024-05-22T00:00:00+00:00",
+      "close": 69166.62,
+      "position": 1.0,
+      "equity": 2.2206972644740732
+    },
+    {
+      "timestamp": "2024-05-23T00:00:00+00:00",
+      "close": 67969.65,
+      "position": 1.0,
+      "equity": 2.1822667613692874
+    },
+    {
+      "timestamp": "2024-05-24T00:00:00+00:00",
+      "close": 68549.99,
+      "position": 1.0,
+      "equity": 2.200899440694443
+    },
+    {
+      "timestamp": "2024-05-25T00:00:00+00:00",
+      "close": 69290.57,
+      "position": 1.0,
+      "equity": 2.2246768636785963
+    },
+    {
+      "timestamp": "2024-05-26T00:00:00+00:00",
+      "close": 68507.67,
+      "position": 1.0,
+      "equity": 2.1995406941165045
+    },
+    {
+      "timestamp": "2024-05-27T00:00:00+00:00",
+      "close": 69436.43,
+      "position": 1.0,
+      "equity": 2.2293599160381907
+    },
+    {
+      "timestamp": "2024-05-28T00:00:00+00:00",
+      "close": 68398.39,
+      "position": 1.0,
+      "equity": 2.1960320970929446
+    },
+    {
+      "timestamp": "2024-05-29T00:00:00+00:00",
+      "close": 67652.42,
+      "position": 1.0,
+      "equity": 2.1720816201377353
+    },
+    {
+      "timestamp": "2024-05-30T00:00:00+00:00",
+      "close": 68352.17,
+      "position": 1.0,
+      "equity": 2.1945481352112743
+    },
+    {
+      "timestamp": "2024-05-31T00:00:00+00:00",
+      "close": 67540.01,
+      "position": 1.0,
+      "equity": 2.1684725298063077
+    },
+    {
+      "timestamp": "2024-06-01T00:00:00+00:00",
+      "close": 67766.85,
+      "position": 1.0,
+      "equity": 2.175755565575199
+    },
+    {
+      "timestamp": "2024-06-02T00:00:00+00:00",
+      "close": 67765.63,
+      "position": 1.0,
+      "equity": 2.175716395659672
+    },
+    {
+      "timestamp": "2024-06-03T00:00:00+00:00",
+      "close": 68809.9,
+      "position": 1.0,
+      "equity": 2.209244238026009
+    },
+    {
+      "timestamp": "2024-06-04T00:00:00+00:00",
+      "close": 70537.84,
+      "position": 1.0,
+      "equity": 2.26472232313665
+    },
+    {
+      "timestamp": "2024-06-05T00:00:00+00:00",
+      "close": 71108.0,
+      "position": 1.0,
+      "equity": 2.2830281584125753
+    },
+    {
+      "timestamp": "2024-06-06T00:00:00+00:00",
+      "close": 70799.06,
+      "position": 1.0,
+      "equity": 2.273109179967675
+    },
+    {
+      "timestamp": "2024-06-07T00:00:00+00:00",
+      "close": 69355.6,
+      "position": 1.0,
+      "equity": 2.2267647486021156
+    },
+    {
+      "timestamp": "2024-06-08T00:00:00+00:00",
+      "close": 69310.46,
+      "position": 1.0,
+      "equity": 2.2253154617276323
+    },
+    {
+      "timestamp": "2024-06-09T00:00:00+00:00",
+      "close": 69648.14,
+      "position": 1.0,
+      "equity": 2.2361571806415763
+    },
+    {
+      "timestamp": "2024-06-10T00:00:00+00:00",
+      "close": 69540.0,
+      "position": 1.0,
+      "equity": 2.2326851850144918
+    },
+    {
+      "timestamp": "2024-06-11T00:00:00+00:00",
+      "close": 67314.24,
+      "position": 1.0,
+      "equity": 2.1612238479797226
+    },
+    {
+      "timestamp": "2024-06-12T00:00:00+00:00",
+      "close": 68263.99,
+      "position": 1.0,
+      "equity": 2.1917169850873948
+    },
+    {
+      "timestamp": "2024-06-13T00:00:00+00:00",
+      "close": 66773.01,
+      "position": 1.0,
+      "equity": 2.143846853405587
+    },
+    {
+      "timestamp": "2024-06-14T00:00:00+00:00",
+      "close": 66043.99,
+      "position": 1.0,
+      "equity": 2.120440581424292
+    },
+    {
+      "timestamp": "2024-06-15T00:00:00+00:00",
+      "close": 66228.25,
+      "position": 1.0,
+      "equity": 2.1263565229283294
+    },
+    {
+      "timestamp": "2024-06-16T00:00:00+00:00",
+      "close": 66676.87,
+      "position": 1.0,
+      "equity": 2.1407601356361408
+    },
+    {
+      "timestamp": "2024-06-17T00:00:00+00:00",
+      "close": 66504.33,
+      "position": 1.0,
+      "equity": 2.1352204821730636
+    },
+    {
+      "timestamp": "2024-06-18T00:00:00+00:00",
+      "close": 65175.32,
+      "position": 1.0,
+      "equity": 2.09255063837473
+    },
+    {
+      "timestamp": "2024-06-19T00:00:00+00:00",
+      "close": 64974.37,
+      "position": 1.0,
+      "equity": 2.086098839583694
+    },
+    {
+      "timestamp": "2024-06-20T00:00:00+00:00",
+      "close": 64869.99,
+      "position": 1.0,
+      "equity": 2.0827475643520024
+    },
+    {
+      "timestamp": "2024-06-21T00:00:00+00:00",
+      "close": 64143.56,
+      "position": 1.0,
+      "equity": 2.059424448174981
+    },
+    {
+      "timestamp": "2024-06-22T00:00:00+00:00",
+      "close": 64262.01,
+      "position": 1.0,
+      "equity": 2.0632274616947535
+    },
+    {
+      "timestamp": "2024-06-23T00:00:00+00:00",
+      "close": 63210.01,
+      "position": 1.0,
+      "equity": 2.0294514361751212
+    },
+    {
+      "timestamp": "2024-06-24T00:00:00+00:00",
+      "close": 60293.3,
+      "position": 1.0,
+      "equity": 1.9358061211624145
+    },
+    {
+      "timestamp": "2024-06-25T00:00:00+00:00",
+      "close": 61806.01,
+      "position": 1.0,
+      "equity": 1.9843739268314289
+    },
+    {
+      "timestamp": "2024-06-26T00:00:00+00:00",
+      "close": 60864.99,
+      "position": 1.0,
+      "equity": 1.9541610793651887
+    },
+    {
+      "timestamp": "2024-06-27T00:00:00+00:00",
+      "close": 61706.47,
+      "position": 1.0,
+      "equity": 1.9811780470023184
+    },
+    {
+      "timestamp": "2024-06-28T00:00:00+00:00",
+      "close": 60427.84,
+      "position": 1.0,
+      "equity": 1.9401257280763031
+    },
+    {
+      "timestamp": "2024-06-29T00:00:00+00:00",
+      "close": 60986.68,
+      "position": 1.0,
+      "equity": 1.9580681179065234
+    },
+    {
+      "timestamp": "2024-06-30T00:00:00+00:00",
+      "close": 62772.01,
+      "position": 1.0,
+      "equity": 2.0153887943713196
+    },
+    {
+      "timestamp": "2024-07-01T00:00:00+00:00",
+      "close": 62899.99,
+      "position": 1.0,
+      "equity": 2.019497782723033
+    },
+    {
+      "timestamp": "2024-07-02T00:00:00+00:00",
+      "close": 62135.47,
+      "position": 1.0,
+      "equity": 1.994951730412891
+    },
+    {
+      "timestamp": "2024-07-03T00:00:00+00:00",
+      "close": 60208.58,
+      "position": 1.0,
+      "equity": 1.9330860594874872
+    },
+    {
+      "timestamp": "2024-07-04T00:00:00+00:00",
+      "close": 57050.01,
+      "position": 1.0,
+      "equity": 1.8316754692540789
+    },
+    {
+      "timestamp": "2024-07-05T00:00:00+00:00",
+      "close": 56628.79,
+      "position": 1.0,
+      "equity": 1.8181515743212084
+    },
+    {
+      "timestamp": "2024-07-06T00:00:00+00:00",
+      "close": 58230.13,
+      "position": 1.0,
+      "equity": 1.869564978033764
+    },
+    {
+      "timestamp": "2024-07-07T00:00:00+00:00",
+      "close": 55857.81,
+      "position": 1.0,
+      "equity": 1.7933981140977044
+    },
+    {
+      "timestamp": "2024-07-08T00:00:00+00:00",
+      "close": 56714.62,
+      "position": 1.0,
+      "equity": 1.8209072741979675
+    },
+    {
+      "timestamp": "2024-07-09T00:00:00+00:00",
+      "close": 58050.0,
+      "position": 1.0,
+      "equity": 1.8637816363257305
+    },
+    {
+      "timestamp": "2024-07-10T00:00:00+00:00",
+      "close": 57725.85,
+      "position": 1.0,
+      "equity": 1.8533743181962734
+    },
+    {
+      "timestamp": "2024-07-11T00:00:00+00:00",
+      "close": 57339.89,
+      "position": 1.0,
+      "equity": 1.8409824980350973
+    },
+    {
+      "timestamp": "2024-07-12T00:00:00+00:00",
+      "close": 57889.1,
+      "position": 1.0,
+      "equity": 1.8586157023845624
+    },
+    {
+      "timestamp": "2024-07-13T00:00:00+00:00",
+      "close": 59204.02,
+      "position": 1.0,
+      "equity": 1.900833165765052
+    },
+    {
+      "timestamp": "2024-07-14T00:00:00+00:00",
+      "close": 60797.91,
+      "position": 1.0,
+      "equity": 1.9520073761409904
+    },
+    {
+      "timestamp": "2024-07-15T00:00:00+00:00",
+      "close": 64724.14,
+      "position": 1.0,
+      "equity": 2.0780648330572897
+    },
+    {
+      "timestamp": "2024-07-16T00:00:00+00:00",
+      "close": 65043.99,
+      "position": 1.0,
+      "equity": 2.08833409328776
+    },
+    {
+      "timestamp": "2024-07-17T00:00:00+00:00",
+      "close": 64087.99,
+      "position": 1.0,
+      "equity": 2.0576402906292346
+    },
+    {
+      "timestamp": "2024-07-18T00:00:00+00:00",
+      "close": 63987.92,
+      "position": 1.0,
+      "equity": 2.0544273943614115
+    },
+    {
+      "timestamp": "2024-07-19T00:00:00+00:00",
+      "close": 66660.0,
+      "position": 1.0,
+      "equity": 2.140218499181278
+    },
+    {
+      "timestamp": "2024-07-20T00:00:00+00:00",
+      "close": 67139.96,
+      "position": 1.0,
+      "equity": 2.1556283292272886
+    },
+    {
+      "timestamp": "2024-07-21T00:00:00+00:00",
+      "close": 68165.34,
+      "position": 1.0,
+      "equity": 2.188549680032726
+    },
+    {
+      "timestamp": "2024-07-22T00:00:00+00:00",
+      "close": 67532.01,
+      "position": 1.0,
+      "equity": 2.168215677901216
+    },
+    {
+      "timestamp": "2024-07-23T00:00:00+00:00",
+      "close": 65936.01,
+      "position": 1.0,
+      "equity": 2.1169737228353096
+    },
+    {
+      "timestamp": "2024-07-24T00:00:00+00:00",
+      "close": 65376.0,
+      "position": 1.0,
+      "equity": 2.0989937684139703
+    },
+    {
+      "timestamp": "2024-07-25T00:00:00+00:00",
+      "close": 65799.95,
+      "position": 1.0,
+      "equity": 2.1126053140594534
+    },
+    {
+      "timestamp": "2024-07-26T00:00:00+00:00",
+      "close": 67907.99,
+      "position": 1.0,
+      "equity": 2.1802870753107904
+    },
+    {
+      "timestamp": "2024-07-27T00:00:00+00:00",
+      "close": 67896.5,
+      "position": 1.0,
+      "equity": 2.1799181717621012
+    },
+    {
+      "timestamp": "2024-07-28T00:00:00+00:00",
+      "close": 68249.88,
+      "position": 1.0,
+      "equity": 2.1912639625397894
+    },
+    {
+      "timestamp": "2024-07-29T00:00:00+00:00",
+      "close": 66784.69,
+      "position": 1.0,
+      "equity": 2.144221857187023
+    },
+    {
+      "timestamp": "2024-07-30T00:00:00+00:00",
+      "close": 66188.0,
+      "position": 1.0,
+      "equity": 2.1250642367808354
+    },
+    {
+      "timestamp": "2024-07-31T00:00:00+00:00",
+      "close": 64628.0,
+      "position": 1.0,
+      "equity": 2.0749781152878444
+    },
+    {
+      "timestamp": "2024-08-01T00:00:00+00:00",
+      "close": 65354.02,
+      "position": 1.0,
+      "equity": 2.09828806780473
+    },
+    {
+      "timestamp": "2024-08-02T00:00:00+00:00",
+      "close": 61498.33,
+      "position": 1.0,
+      "equity": 1.9744954025615817
+    },
+    {
+      "timestamp": "2024-08-03T00:00:00+00:00",
+      "close": 60697.99,
+      "position": 1.0,
+      "equity": 1.948799295846389
+    },
+    {
+      "timestamp": "2024-08-04T00:00:00+00:00",
+      "close": 58161.0,
+      "position": 1.0,
+      "equity": 1.8673454565088865
+    },
+    {
+      "timestamp": "2024-08-05T00:00:00+00:00",
+      "close": 54018.81,
+      "position": 1.0,
+      "equity": 1.7343542824146214
+    },
+    {
+      "timestamp": "2024-08-06T00:00:00+00:00",
+      "close": 56022.01,
+      "position": 1.0,
+      "equity": 1.7986699994497242
+    },
+    {
+      "timestamp": "2024-08-07T00:00:00+00:00",
+      "close": 55134.16,
+      "position": 1.0,
+      "equity": 1.7701642539577036
+    },
+    {
+      "timestamp": "2024-08-08T00:00:00+00:00",
+      "close": 61685.99,
+      "position": 1.0,
+      "equity": 1.9805205061252833
+    },
+    {
+      "timestamp": "2024-08-09T00:00:00+00:00",
+      "close": 60837.99,
+      "position": 1.0,
+      "equity": 1.9532942041855035
+    },
+    {
+      "timestamp": "2024-08-10T00:00:00+00:00",
+      "close": 60923.51,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-11T00:00:00+00:00",
+      "close": 58712.59,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-12T00:00:00+00:00",
+      "close": 59346.64,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-13T00:00:00+00:00",
+      "close": 60587.15,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-14T00:00:00+00:00",
+      "close": 58683.39,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-15T00:00:00+00:00",
+      "close": 57541.06,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-16T00:00:00+00:00",
+      "close": 58874.6,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-17T00:00:00+00:00",
+      "close": 59491.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-18T00:00:00+00:00",
+      "close": 58427.35,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-19T00:00:00+00:00",
+      "close": 59438.5,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-20T00:00:00+00:00",
+      "close": 59013.8,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-21T00:00:00+00:00",
+      "close": 61156.03,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-22T00:00:00+00:00",
+      "close": 60375.84,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-23T00:00:00+00:00",
+      "close": 64037.24,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-24T00:00:00+00:00",
+      "close": 64157.01,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-25T00:00:00+00:00",
+      "close": 64220.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-26T00:00:00+00:00",
+      "close": 62834.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-27T00:00:00+00:00",
+      "close": 59415.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-28T00:00:00+00:00",
+      "close": 59034.9,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-29T00:00:00+00:00",
+      "close": 59359.01,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-30T00:00:00+00:00",
+      "close": 59123.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-08-31T00:00:00+00:00",
+      "close": 58973.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-01T00:00:00+00:00",
+      "close": 57301.86,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-02T00:00:00+00:00",
+      "close": 59132.13,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-03T00:00:00+00:00",
+      "close": 57487.73,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-04T00:00:00+00:00",
+      "close": 57970.9,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-05T00:00:00+00:00",
+      "close": 56180.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-06T00:00:00+00:00",
+      "close": 53962.97,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-07T00:00:00+00:00",
+      "close": 54160.86,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-08T00:00:00+00:00",
+      "close": 54869.95,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-09T00:00:00+00:00",
+      "close": 57042.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-10T00:00:00+00:00",
+      "close": 57635.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-11T00:00:00+00:00",
+      "close": 57338.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-12T00:00:00+00:00",
+      "close": 58132.32,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-13T00:00:00+00:00",
+      "close": 60498.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-14T00:00:00+00:00",
+      "close": 59993.03,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-15T00:00:00+00:00",
+      "close": 59132.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-16T00:00:00+00:00",
+      "close": 58213.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-17T00:00:00+00:00",
+      "close": 60313.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-18T00:00:00+00:00",
+      "close": 61759.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-19T00:00:00+00:00",
+      "close": 62947.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-20T00:00:00+00:00",
+      "close": 63201.05,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-21T00:00:00+00:00",
+      "close": 63348.96,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-22T00:00:00+00:00",
+      "close": 63578.76,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-23T00:00:00+00:00",
+      "close": 63339.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-24T00:00:00+00:00",
+      "close": 64262.7,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-25T00:00:00+00:00",
+      "close": 63152.01,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-26T00:00:00+00:00",
+      "close": 65173.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-27T00:00:00+00:00",
+      "close": 65769.95,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-28T00:00:00+00:00",
+      "close": 65858.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-29T00:00:00+00:00",
+      "close": 65602.01,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-09-30T00:00:00+00:00",
+      "close": 63327.59,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-01T00:00:00+00:00",
+      "close": 60805.78,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-02T00:00:00+00:00",
+      "close": 60649.28,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-03T00:00:00+00:00",
+      "close": 60752.71,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-04T00:00:00+00:00",
+      "close": 62086.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-05T00:00:00+00:00",
+      "close": 62058.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-06T00:00:00+00:00",
+      "close": 62819.91,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-07T00:00:00+00:00",
+      "close": 62224.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-08T00:00:00+00:00",
+      "close": 62160.49,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-09T00:00:00+00:00",
+      "close": 60636.02,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-10T00:00:00+00:00",
+      "close": 60326.39,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-11T00:00:00+00:00",
+      "close": 62540.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-12T00:00:00+00:00",
+      "close": 63206.22,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-13T00:00:00+00:00",
+      "close": 62870.02,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-14T00:00:00+00:00",
+      "close": 66083.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-15T00:00:00+00:00",
+      "close": 67074.14,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-16T00:00:00+00:00",
+      "close": 67620.01,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-17T00:00:00+00:00",
+      "close": 67421.78,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-18T00:00:00+00:00",
+      "close": 68428.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-19T00:00:00+00:00",
+      "close": 68378.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-20T00:00:00+00:00",
+      "close": 69031.99,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-21T00:00:00+00:00",
+      "close": 67377.5,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-22T00:00:00+00:00",
+      "close": 67426.0,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-23T00:00:00+00:00",
+      "close": 66668.65,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-24T00:00:00+00:00",
+      "close": 68198.28,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-25T00:00:00+00:00",
+      "close": 66698.33,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-26T00:00:00+00:00",
+      "close": 67092.76,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-27T00:00:00+00:00",
+      "close": 68021.7,
+      "position": 0.0,
+      "equity": 1.9531058911243635
+    },
+    {
+      "timestamp": "2024-10-28T00:00:00+00:00",
+      "close": 69962.21,
+      "position": 1.0,
+      "equity": 1.950176232287677
+    },
+    {
+      "timestamp": "2024-10-29T00:00:00+00:00",
+      "close": 72736.42,
+      "position": 1.0,
+      "equity": 2.0275065282485216
+    },
+    {
+      "timestamp": "2024-10-30T00:00:00+00:00",
+      "close": 72344.74,
+      "position": 1.0,
+      "equity": 2.016588562297154
+    },
+    {
+      "timestamp": "2024-10-31T00:00:00+00:00",
+      "close": 70292.01,
+      "position": 1.0,
+      "equity": 1.9593693112571442
+    },
+    {
+      "timestamp": "2024-11-01T00:00:00+00:00",
+      "close": 69496.01,
+      "position": 1.0,
+      "equity": 1.9371810430348997
+    },
+    {
+      "timestamp": "2024-11-02T00:00:00+00:00",
+      "close": 69374.74,
+      "position": 1.0,
+      "equity": 1.9338006770960665
+    },
+    {
+      "timestamp": "2024-11-03T00:00:00+00:00",
+      "close": 68775.99,
+      "position": 1.0,
+      "equity": 1.917110695188945
+    },
+    {
+      "timestamp": "2024-11-04T00:00:00+00:00",
+      "close": 67850.01,
+      "position": 1.0,
+      "equity": 1.8912992723140276
+    },
+    {
+      "timestamp": "2024-11-05T00:00:00+00:00",
+      "close": 69372.01,
+      "position": 1.0,
+      "equity": 1.9337245791409823
+    },
+    {
+      "timestamp": "2024-11-06T00:00:00+00:00",
+      "close": 75571.99,
+      "position": 1.0,
+      "equity": 2.1065472163426797
+    },
+    {
+      "timestamp": "2024-11-07T00:00:00+00:00",
+      "close": 75857.89,
+      "position": 1.0,
+      "equity": 2.114516595594865
+    },
+    {
+      "timestamp": "2024-11-08T00:00:00+00:00",
+      "close": 76509.78,
+      "position": 1.0,
+      "equity": 2.132687839528783
+    },
+    {
+      "timestamp": "2024-11-09T00:00:00+00:00",
+      "close": 76677.46,
+      "position": 1.0,
+      "equity": 2.1373618707040425
+    },
+    {
+      "timestamp": "2024-11-10T00:00:00+00:00",
+      "close": 80370.01,
+      "position": 1.0,
+      "equity": 2.240290626764405
+    },
+    {
+      "timestamp": "2024-11-11T00:00:00+00:00",
+      "close": 88647.99,
+      "position": 1.0,
+      "equity": 2.4710369088980424
+    },
+    {
+      "timestamp": "2024-11-12T00:00:00+00:00",
+      "close": 87952.01,
+      "position": 1.0,
+      "equity": 2.451636669052166
+    },
+    {
+      "timestamp": "2024-11-13T00:00:00+00:00",
+      "close": 90375.2,
+      "position": 1.0,
+      "equity": 2.5191823847223422
+    },
+    {
+      "timestamp": "2024-11-14T00:00:00+00:00",
+      "close": 87325.59,
+      "position": 1.0,
+      "equity": 2.4341753939519415
+    },
+    {
+      "timestamp": "2024-11-15T00:00:00+00:00",
+      "close": 91032.07,
+      "position": 1.0,
+      "equity": 2.5374924447061935
+    },
+    {
+      "timestamp": "2024-11-16T00:00:00+00:00",
+      "close": 90586.92,
+      "position": 1.0,
+      "equity": 2.525084018074118
+    },
+    {
+      "timestamp": "2024-11-17T00:00:00+00:00",
+      "close": 89855.99,
+      "position": 1.0,
+      "equity": 2.5047095571549156
+    },
+    {
+      "timestamp": "2024-11-18T00:00:00+00:00",
+      "close": 90464.08,
+      "position": 1.0,
+      "equity": 2.5216598888424335
+    },
+    {
+      "timestamp": "2024-11-19T00:00:00+00:00",
+      "close": 92310.79,
+      "position": 1.0,
+      "equity": 2.5731363923709525
+    },
+    {
+      "timestamp": "2024-11-20T00:00:00+00:00",
+      "close": 94286.56,
+      "position": 1.0,
+      "equity": 2.628210405820028
+    },
+    {
+      "timestamp": "2024-11-21T00:00:00+00:00",
+      "close": 98317.12,
+      "position": 1.0,
+      "equity": 2.740561092209286
+    },
+    {
+      "timestamp": "2024-11-22T00:00:00+00:00",
+      "close": 98892.0,
+      "position": 1.0,
+      "equity": 2.7565857048168287
+    },
+    {
+      "timestamp": "2024-11-23T00:00:00+00:00",
+      "close": 97672.4,
+      "position": 1.0,
+      "equity": 2.722589709937621
+    },
+    {
+      "timestamp": "2024-11-24T00:00:00+00:00",
+      "close": 97900.04,
+      "position": 1.0,
+      "equity": 2.7289351086538414
+    },
+    {
+      "timestamp": "2024-11-25T00:00:00+00:00",
+      "close": 93010.01,
+      "position": 1.0,
+      "equity": 2.592626946273412
+    },
+    {
+      "timestamp": "2024-11-26T00:00:00+00:00",
+      "close": 91965.16,
+      "position": 1.0,
+      "equity": 2.5635020567608344
+    },
+    {
+      "timestamp": "2024-11-27T00:00:00+00:00",
+      "close": 95863.11,
+      "position": 1.0,
+      "equity": 2.6721562780132184
+    },
+    {
+      "timestamp": "2024-11-28T00:00:00+00:00",
+      "close": 95643.98,
+      "position": 1.0,
+      "equity": 2.666048093069072
+    },
+    {
+      "timestamp": "2024-11-29T00:00:00+00:00",
+      "close": 97460.0,
+      "position": 1.0,
+      "equity": 2.7166691217838466
+    },
+    {
+      "timestamp": "2024-11-30T00:00:00+00:00",
+      "close": 96407.99,
+      "position": 1.0,
+      "equity": 2.687344649356104
+    },
+    {
+      "timestamp": "2024-12-01T00:00:00+00:00",
+      "close": 97185.18,
+      "position": 1.0,
+      "equity": 2.709008594305408
+    },
+    {
+      "timestamp": "2024-12-02T00:00:00+00:00",
+      "close": 95840.62,
+      "position": 1.0,
+      "equity": 2.6715293758118137
+    },
+    {
+      "timestamp": "2024-12-03T00:00:00+00:00",
+      "close": 95849.69,
+      "position": 1.0,
+      "equity": 2.6717821994208286
+    },
+    {
+      "timestamp": "2024-12-04T00:00:00+00:00",
+      "close": 98587.32,
+      "position": 1.0,
+      "equity": 2.7480928385329686
+    },
+    {
+      "timestamp": "2024-12-05T00:00:00+00:00",
+      "close": 96945.63,
+      "position": 1.0,
+      "equity": 2.7023312078071187
+    },
+    {
+      "timestamp": "2024-12-06T00:00:00+00:00",
+      "close": 99740.84,
+      "position": 1.0,
+      "equity": 2.7802468726532235
+    },
+    {
+      "timestamp": "2024-12-07T00:00:00+00:00",
+      "close": 99831.99,
+      "position": 1.0,
+      "equity": 2.7827876523623414
+    },
+    {
+      "timestamp": "2024-12-08T00:00:00+00:00",
+      "close": 101109.59,
+      "position": 1.0,
+      "equity": 2.81840038035322
+    },
+    {
+      "timestamp": "2024-12-09T00:00:00+00:00",
+      "close": 97276.47,
+      "position": 1.0,
+      "equity": 2.711553276473761
+    },
+    {
+      "timestamp": "2024-12-10T00:00:00+00:00",
+      "close": 96593.0,
+      "position": 1.0,
+      "equity": 2.6925017492352468
+    },
+    {
+      "timestamp": "2024-12-11T00:00:00+00:00",
+      "close": 101125.0,
+      "position": 1.0,
+      "equity": 2.8188299296161663
+    },
+    {
+      "timestamp": "2024-12-12T00:00:00+00:00",
+      "close": 100004.29,
+      "position": 1.0,
+      "equity": 2.7875904646923577
+    },
+    {
+      "timestamp": "2024-12-13T00:00:00+00:00",
+      "close": 101424.25,
+      "position": 1.0,
+      "equity": 2.8271714362311244
+    },
+    {
+      "timestamp": "2024-12-14T00:00:00+00:00",
+      "close": 101420.0,
+      "position": 1.0,
+      "equity": 2.827052968718631
+    },
+    {
+      "timestamp": "2024-12-15T00:00:00+00:00",
+      "close": 104463.99,
+      "position": 1.0,
+      "equity": 2.911903303625453
+    },
+    {
+      "timestamp": "2024-12-16T00:00:00+00:00",
+      "close": 106058.66,
+      "position": 1.0,
+      "equity": 2.956354265542496
+    },
+    {
+      "timestamp": "2024-12-17T00:00:00+00:00",
+      "close": 106133.74,
+      "position": 1.0,
+      "equity": 2.9584470986808458
+    },
+    {
+      "timestamp": "2024-12-18T00:00:00+00:00",
+      "close": 100204.01,
+      "position": 1.0,
+      "equity": 2.7931576015382706
+    },
+    {
+      "timestamp": "2024-12-19T00:00:00+00:00",
+      "close": 97461.86,
+      "position": 1.0,
+      "equity": 2.716720968742256
+    },
+    {
+      "timestamp": "2024-12-20T00:00:00+00:00",
+      "close": 97805.44,
+      "position": 1.0,
+      "equity": 2.72629816119929
+    },
+    {
+      "timestamp": "2024-12-21T00:00:00+00:00",
+      "close": 97291.99,
+      "position": 1.0,
+      "equity": 2.7119858919546775
+    },
+    {
+      "timestamp": "2024-12-22T00:00:00+00:00",
+      "close": 95186.27,
+      "position": 1.0,
+      "equity": 2.653289560094194
+    },
+    {
+      "timestamp": "2024-12-23T00:00:00+00:00",
+      "close": 94881.47,
+      "position": 1.0,
+      "equity": 2.6447933488452744
+    },
+    {
+      "timestamp": "2024-12-24T00:00:00+00:00",
+      "close": 98663.58,
+      "position": 1.0,
+      "equity": 2.7502185638277274
+    },
+    {
+      "timestamp": "2024-12-25T00:00:00+00:00",
+      "close": 99429.6,
+      "position": 1.0,
+      "equity": 2.7715711482794907
+    },
+    {
+      "timestamp": "2024-12-26T00:00:00+00:00",
+      "close": 95791.6,
+      "position": 1.0,
+      "equity": 2.6701629575853634
+    },
+    {
+      "timestamp": "2024-12-27T00:00:00+00:00",
+      "close": 94299.03,
+      "position": 1.0,
+      "equity": 2.6285580034390374
+    },
+    {
+      "timestamp": "2024-12-28T00:00:00+00:00",
+      "close": 95300.0,
+      "position": 1.0,
+      "equity": 2.65645975072851
+    },
+    {
+      "timestamp": "2024-12-29T00:00:00+00:00",
+      "close": 93738.2,
+      "position": 1.0,
+      "equity": 2.612925030490443
+    },
+    {
+      "timestamp": "2024-12-30T00:00:00+00:00",
+      "close": 92792.05,
+      "position": 1.0,
+      "equity": 2.586551374738588
+    },
+    {
+      "timestamp": "2024-12-31T00:00:00+00:00",
+      "close": 93576.0,
+      "position": 1.0,
+      "equity": 2.6084037527195285
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "close": 94591.79,
+      "position": 1.0,
+      "equity": 2.6367186031937413
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "close": 96984.79,
+      "position": 1.0,
+      "equity": 2.7034227814045844
+    },
+    {
+      "timestamp": "2025-01-03T00:00:00+00:00",
+      "close": 98174.18,
+      "position": 1.0,
+      "equity": 2.736576681330282
+    },
+    {
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "close": 98220.5,
+      "position": 1.0,
+      "equity": 2.7378678378429133
+    },
+    {
+      "timestamp": "2025-01-05T00:00:00+00:00",
+      "close": 98363.61,
+      "position": 1.0,
+      "equity": 2.7418569874224175
+    },
+    {
+      "timestamp": "2025-01-06T00:00:00+00:00",
+      "close": 102235.6,
+      "position": 1.0,
+      "equity": 2.8497875812337843
+    },
+    {
+      "timestamp": "2025-01-07T00:00:00+00:00",
+      "close": 96954.61,
+      "position": 1.0,
+      "equity": 2.7025815226923386
+    },
+    {
+      "timestamp": "2025-01-08T00:00:00+00:00",
+      "close": 95060.61,
+      "position": 1.0,
+      "equity": 2.6497868241836318
+    },
+    {
+      "timestamp": "2025-01-09T00:00:00+00:00",
+      "close": 92552.49,
+      "position": 1.0,
+      "equity": 2.57987370949321
+    },
+    {
+      "timestamp": "2025-01-10T00:00:00+00:00",
+      "close": 94726.11,
+      "position": 1.0,
+      "equity": 2.640462734082701
+    },
+    {
+      "timestamp": "2025-01-11T00:00:00+00:00",
+      "close": 94599.99,
+      "position": 1.0,
+      "equity": 2.6369471758060814
+    },
+    {
+      "timestamp": "2025-01-12T00:00:00+00:00",
+      "close": 94545.06,
+      "position": 1.0,
+      "equity": 2.6354160180504933
+    },
+    {
+      "timestamp": "2025-01-13T00:00:00+00:00",
+      "close": 94536.1,
+      "position": 1.0,
+      "equity": 2.635166260659449
+    },
+    {
+      "timestamp": "2025-01-14T00:00:00+00:00",
+      "close": 96560.86,
+      "position": 1.0,
+      "equity": 2.6916058560937093
+    },
+    {
+      "timestamp": "2025-01-15T00:00:00+00:00",
+      "close": 100497.35,
+      "position": 1.0,
+      "equity": 2.8013343686240897
+    },
+    {
+      "timestamp": "2025-01-16T00:00:00+00:00",
+      "close": 99987.3,
+      "position": 1.0,
+      "equity": 2.787116873389472
+    },
+    {
+      "timestamp": "2025-01-17T00:00:00+00:00",
+      "close": 104077.48,
+      "position": 1.0,
+      "equity": 2.9011294499186926
+    }
+  ],
+  "benchmark": {
+    "name": "buy-and-hold",
+    "metrics": {
+      "ending_equity": 3.4884237271465337,
+      "total_return": 2.4884237271465337,
+      "annualized_return": 0.4292152018612434,
+      "annualized_volatility": 0.5608176449159541,
+      "sharpe_zero_rate": 0.9182321643054929,
+      "max_drawdown": -0.7662925431645937,
+      "trades": 1,
+      "turnover": 1.0
+    }
+  }
+}

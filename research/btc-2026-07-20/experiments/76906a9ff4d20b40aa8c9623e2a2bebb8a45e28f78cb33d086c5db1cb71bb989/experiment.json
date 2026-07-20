@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "76906a9ff4d20b40aa8c9623e2a2bebb8a45e28f78cb33d086c5db1cb71bb989",
+  "created_at": "2026-07-20T11:23:38.964110+00:00",
+  "config": {
+    "system_version": "0.3.0",
+    "asset": "BTC/USDT",
+    "hypothesis": "50日均线高于200日均线时的趋势过滤可能降低长期回撤",
+    "invalidation": "样本外总收益不优于同期买入持有且未显著降低最大回撤",
+    "strategy": "ma-cross",
+    "train_ratio": 0.7,
+    "fast": 50,
+    "slow": 200,
+    "lookback": 14,
+    "fee_bps": 10.0,
+    "slippage_bps": 5.0,
+    "periods_per_year": 365,
+    "periods_per_year_source": "inferred-from-median-interval",
+    "min_partition_rows": 30,
+    "data_sha256": "558ef151b154be923a2f5e2f3f90b51e44b62323839fef2e4d5bd8866a16e185",
+    "code_sha256": {
+      "research_core.py": "d0b41ea2f544edfd55ddfeeaf7b356a518ec4370f9bd55094006581c36392152",
+      "run_experiment.py": "daa494ff78c20c3642802f3dfbb00f4571f769e6aeebda5f666f5e021db86c54"
+    }
+  },
+  "split": {
+    "method": "chronological independent partitions",
+    "index": 1278,
+    "train_rows": 1278,
+    "test_rows": 548,
+    "train_end": "2025-01-17T00:00:00+00:00",
+    "test_start": "2025-01-18T00:00:00+00:00",
+    "warning": "The test partition initializes strategy state independently; its warm-up occurs inside the test period."
+  },
+  "artifacts": {
+    "data_snapshot": {
+      "file": "data_snapshot.csv",
+      "sha256": "558ef151b154be923a2f5e2f3f90b51e44b62323839fef2e4d5bd8866a16e185"
+    },
+    "train_result": {
+      "file": "train_result.json",
+      "sha256": "e536ebddde8b7a67fba28babbc093e5ee1e908196d3c3b94fc2b55eb6f778700"
+    },
+    "test_result": {
+      "file": "test_result.json",
+      "sha256": "bca05c053a4028e772422141cb68d8425f1367ac96aafbcdd5c79ba8cea0fe40"
+    }
+  },
+  "summary": {
+    "train_total_return": 1.9011294499186926,
+    "train_benchmark_return": 2.4884237271465337,
+    "test_total_return": -0.17656117035006136,
+    "test_benchmark_return": -0.3819071690897793,
+    "test_excess_return": 0.20534599873971793,
+    "test_max_drawdown": -0.24497713642402652
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "provider": "binance-public-market-api",
+  "provider_origin": "https://data-api.binance.vision",
+  "symbol": "BTCUSDT",
+  "interval": "1d",
+  "requested_start": "2021-07-20T00:00:00Z",
+  "requested_end": "2026-07-20T00:00:00Z",
+  "retrieved_at": "2026-07-20T11:22:50.926000+00:00",
+  "rows": 1826,
+  "excluded_open_klines": 1,
+  "start": "2021-07-20T00:00:00+00:00",
+  "end": "2026-07-19T00:00:00+00:00",
+  "observed_interval_seconds": 86400.0,
+  "request_count": 2,
+  "files": {
+    "raw.json": {
+      "sha256": "7b44dc44ca23daa49df13696948ecac2173cc0e965cfb6d97f68553d45cfb864",
+      "bytes": 566026
+    },
+    "market.csv": {
+      "sha256": "558ef151b154be923a2f5e2f3f90b51e44b62323839fef2e4d5bd8866a16e185",
+      "bytes": 135835
+    }
+  }
+}

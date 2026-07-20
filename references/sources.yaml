@@ -1,0 +1,23 @@
+schema_version: "1.0"
+sources:
+  - id: "example-project-releases"
+    enabled: false
+    category: "primary-project-release"
+    name: "Replace with verified project release feed"
+    url: ""
+    identity_verified: false
+    conflicts_disclosed: false
+    update_frequency: "unknown"
+    last_reviewed: ""
+    notes: "A configured source is evidence input, not an endorsement."
+  - id: "example-repository"
+    enabled: false
+    category: "source-code-repository"
+    name: "Replace with canonical repository"
+    url: ""
+    identity_verified: false
+    conflicts_disclosed: false
+    update_frequency: "unknown"
+    last_reviewed: ""
+    notes: "Track unique contributors, releases, security issues, and usage; do not score commit count alone."
+

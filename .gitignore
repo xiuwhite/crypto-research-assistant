@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
+*~
+
+# Local ad-hoc outputs (curated files under research/ remain trackable)
+/snapshots/
+/experiments/
+/result.json
+/report.md
